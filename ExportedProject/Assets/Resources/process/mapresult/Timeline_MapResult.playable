@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 337831424, guid: 6a10b2909283487f913b00d94cd3faf5, type: 3}
+  m_Name: Timeline_MapResult
+  m_EditorClassIdentifier:
+  m_NextId: 0
+  m_Tracks:
+  - {fileID: 114831354576261382}
+  - {fileID: 114236847437574858}
+  - {fileID: 114279552378380327}
+  - {fileID: 114355502088984949}
+  m_FixedDuration: 0
+  m_EditorSettings:
+    m_Framerate: 60
+  m_DurationMode: 0
+  m_Version: 0
+--- !u!114 &114831354576261382
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1544527758, guid: 6a10b2909283487f913b00d94cd3faf5, type: 3}
+  m_Name: StartScene
+  m_EditorClassIdentifier:
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename:
+  m_AnimClip: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children:
+  - {fileID: 11400000, guid: b6b6b912936be19429155f2cc2d09f7f, type: 2}
+  - {fileID: 11400000, guid: f40f85bf8dcb1bc43b803b1b53c4531f, type: 2}
+  - {fileID: 11400000, guid: 4ce16161a8bc8844784730d6df475856, type: 2}
+  m_Clips: []
+  m_Version: 2
+--- !u!114 &114236847437574858
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1544527758, guid: 6a10b2909283487f913b00d94cd3faf5, type: 3}
+  m_Name: GaugeScene
+  m_EditorClassIdentifier:
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename:
+  m_AnimClip: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children:
+  - {fileID: 11400000, guid: 6a882ca3acf366d46822061dd82eadf9, type: 2}
+  - {fileID: 11400000, guid: ce6b2a69787373448aebfbe94ad34007, type: 2}
+  - {fileID: 11400000, guid: d66b028fe5e6229469cece006fd7b8f9, type: 2}
+  - {fileID: 11400000, guid: 9f8d59808cde5db4b8a4ab5b6296e1cc, type: 2}
+  - {fileID: 11400000, guid: 03869016b3de7fa44be0dbd404fdb7dc, type: 2}
+  m_Clips: []
+  m_Version: 2
+--- !u!114 &114279552378380327
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1544527758, guid: 6a10b2909283487f913b00d94cd3faf5, type: 3}
+  m_Name: BonusScene
+  m_EditorClassIdentifier:
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename:
+  m_AnimClip: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children:
+  - {fileID: 11400000, guid: 2f862ca5d4472de4681461104fbf6122, type: 2}
+  - {fileID: 11400000, guid: bb428231aa5b5fb4391892df60d33402, type: 2}
+  - {fileID: 11400000, guid: c50cf5138d95d00429f47c414fd95599, type: 2}
+  - {fileID: 11400000, guid: 86ec4a95de2b15547a90177652976224, type: 2}
+  m_Clips: []
+  m_Version: 2
+--- !u!114 &114355502088984949
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1544527758, guid: 6a10b2909283487f913b00d94cd3faf5, type: 3}
+  m_Name: LevelUP
+  m_EditorClassIdentifier:
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename:
+  m_AnimClip: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children:
+  - {fileID: 11400000, guid: 111e0b3338820d4428bcf25247b32eb8, type: 2}
+  - {fileID: 11400000, guid: c8b0d2ad8158d924d9f80a4e0c996b3b, type: 2}
+  m_Clips: []
+  m_Version: 2

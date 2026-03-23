@@ -1,0 +1,32 @@
+using System;
+
+namespace Manager.MaiStudio
+{
+	[Serializable]
+	public enum ReleaseItemConditionKind
+	{
+		None = 0,
+		PLAY_KIKAN = 1,
+		CHARA_KANYUU = 2,
+		CHARA_SIYOU = 3,
+		CHARA_KAKUSEI = 4,
+		MAP_CHARA_RUIKEI_KAISUU = 5,
+		MAP_CHARA_RUIKEI_KAKUSEI = 6,
+		MAP_KAIKIN = 7,
+		MAP_COMPLETE = 8,
+		MUSIC_PLAY = 9,
+		MUSIC_TASSEI = 10,
+		MUSIC_ONCE_PLAY = 11,
+		LOGIN_RENZOKU_DAYS = 12,
+		LOGIN_RUIKEI_DAYS = 13,
+		PLAY_GAME_COUNT = 14,
+		PLAY_MUSIC_COUNT = 15,
+		CHUNITHM_GAME_MUSIC_COUNT = 16,
+		ONEGKI_GAME_MUSIC_COUNT = 17,
+		NPC_WIN_LOSE = 18,
+		NPC_REN_WIN_LOSE = 19,
+		PC_WIN_LOSE = 20,
+		PC_REN_WIN_LOSE = 21,
+		RATING = 22
+	}
+}

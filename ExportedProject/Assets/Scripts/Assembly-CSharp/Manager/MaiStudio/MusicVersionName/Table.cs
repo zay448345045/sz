@@ -1,0 +1,33 @@
+namespace Manager.MaiStudio.MusicVersionName
+{
+	public enum Table
+	{
+		maimai = 0,
+		maimaiPLUS = 1,
+		GreeN = 2,
+		GreeNPLUS = 3,
+		ORANGE = 4,
+		ORANGEPLUS = 5,
+		PiNK = 6,
+		PiNKPLUS = 7,
+		MURASAKi = 8,
+		MURASAKiPLUS = 9,
+		MiLK = 10,
+		MiLKPLUS = 11,
+		FiNALE = 12,
+		maimaDX = 13,
+		maimaDXPLUS = 14,
+		Splash = 15,
+		SplashPLUS = 16,
+		UNiVERSE = 17,
+		UNiVERSEPLUS = 18,
+		FESTiVAL = 19,
+		FESTiVALPLUS = 20,
+		BUDDiES = 21,
+		BUDDiESPLUS = 22,
+		PRiSM = 23,
+		PRiSMPLUS = 24,
+		CiRCLE = 25,
+		CiRCLEPLUS = 26
+	}
+}

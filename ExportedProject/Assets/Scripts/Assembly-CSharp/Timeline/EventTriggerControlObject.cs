@@ -1,0 +1,23 @@
+using System;
+
+namespace Timeline
+{
+	public class EventTriggerControlObject : TimeControlBaseObject
+	{
+		public Action TriggerAction;
+
+		public override void OnClipPlay()
+		{
+			Trigger();
+		}
+
+		private void Trigger()
+		{
+			Action triggerAction = TriggerAction;
+			if (triggerAction != null)
+			{
+				triggerAction();
+			}
+		}
+	}
+}

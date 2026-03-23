@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 337831424, guid: 6a10b2909283487f913b00d94cd3faf5, type: 3}
+  m_Name: One_Play_Timeline
+  m_EditorClassIdentifier:
+  m_NextId: 0
+  m_Tracks:
+  - {fileID: 114496350702662413}
+  - {fileID: 114504706419814931}
+  m_FixedDuration: 0
+  m_EditorSettings:
+    m_Framerate: 60
+  m_DurationMode: 0
+  m_Version: 0
+--- !u!114 &114496350702662413
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1544527758, guid: 6a10b2909283487f913b00d94cd3faf5, type: 3}
+  m_Name: In
+  m_EditorClassIdentifier:
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename:
+  m_AnimClip: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children:
+  - {fileID: 11400000, guid: 823611e685c397e4685d2cae4c820ba9, type: 2}
+  - {fileID: 11400000, guid: 98a1d8d120c0603498cd17ae8bc5d07e, type: 2}
+  - {fileID: 11400000, guid: fccb42a02043974459d1ba60cffb3280, type: 2}
+  - {fileID: 11400000, guid: c597eb2e78440a24992015d0095e7c52, type: 2}
+  - {fileID: 11400000, guid: c95ce58c9f68a2f4f9b76dbfeb2f2c21, type: 2}
+  - {fileID: 11400000, guid: 2a95106e36feb1e4080df94861b24d7c, type: 2}
+  - {fileID: 11400000, guid: eb91ff735ab5ea341aab932b51695915, type: 2}
+  m_Clips: []
+  m_Version: 2
+--- !u!114 &114504706419814931
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1544527758, guid: 6a10b2909283487f913b00d94cd3faf5, type: 3}
+  m_Name: Out
+  m_EditorClassIdentifier:
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename:
+  m_AnimClip: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children:
+  - {fileID: 11400000, guid: f3f721886f874e6458848001bfc3bd38, type: 2}
+  - {fileID: 11400000, guid: edbc6e659f3ae06458ef0121472caea8, type: 2}
+  - {fileID: 11400000, guid: 21121306d7f5fff47b8a884c87e32a51, type: 2}
+  - {fileID: 11400000, guid: 6f2ec8bc901018644a6751c718a8a946, type: 2}
+  - {fileID: 11400000, guid: 357c6d034d42b154e91775f7947e2513, type: 2}
+  - {fileID: 11400000, guid: 62e832aeeae477440a15a1fd9e357092, type: 2}
+  - {fileID: 11400000, guid: 65e9b6da4194af54197832493d31dd85, type: 2}
+  m_Clips: []
+  m_Version: 2

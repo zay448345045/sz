@@ -1,0 +1,304 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1432941797931054
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 224903665287863428}
+  - component: {fileID: 114760736531044003}
+  m_Layer: 0
+  m_Name: TestModePageDebugSoundTest
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1309513989167186
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 224630228246747784}
+  - component: {fileID: 222178891776546775}
+  - component: {fileID: 114927823303798895}
+  m_Layer: 0
+  m_Name: RawImage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &224903665287863428
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1432941797931054}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 224630228246747784}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 1080, y: 1080}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &114760736531044003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1432941797931054}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90c6eadae39cc8a92bf6e1aac76b95b3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  BaseFont: {fileID: 0}
+  TopMargin: 0.3
+  BottomMargin: 0.3
+  ItemTopLine: 2
+  LeftMargin: 0.25
+  LabelWidth: 0.1
+  RightMargin: 0
+  Titles:
+  - デバッグ：サウンドテスト
+  ItemNum: 0
+  _itemDefines:
+  - LineNumber: 0
+    Label: SE
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 1
+    Label: 戻る
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 2
+    Label: 進む
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 3
+    Label: 再生
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 4
+    Label: 停止
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 6
+    Label: VOICE
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 7
+    Label: 戻る
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 8
+    Label: 進む
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 9
+    Label: 再生
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 11
+    Label: P_VOICE
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 12
+    Label: 戻る
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 13
+    Label: 進む
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 14
+    Label: 再生
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 16
+    Label: パートナー
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 17
+    Label: 戻る
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 18
+    Label: 進む
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 20
+    Label: 楽曲
+    IsSelectable: 1
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 21
+    Label: 戻る
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 22
+    Label: 進む
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 23
+    Label: 再生
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 26
+    Label: 終了
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 1
+    IsDefaultSelection: 1
+  _opType: 1
+  NextPagePrefab: {fileID: 0}
+  Parent: {fileID: 0}
+--- !u!224 &224630228246747784
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1309513989167186}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 1080, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 224903665287863428}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 1080, y: 0}
+  m_SizeDelta: {x: 1080, y: 1080}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &222178891776546775
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1309513989167186}
+  m_CullTransparentMesh: 0
+--- !u!114 &114927823303798895
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1309513989167186}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -98529514, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_Texture: {fileID: 0}
+  m_UVRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1

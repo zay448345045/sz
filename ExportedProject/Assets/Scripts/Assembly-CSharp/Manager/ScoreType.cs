@@ -1,0 +1,9 @@
+namespace Manager
+{
+	public enum ScoreType
+	{
+		Solo = 0,
+		L = 1,
+		R = 2
+	}
+}

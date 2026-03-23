@@ -1,0 +1,200 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1808181475158865
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 224842999029341478}
+  - component: {fileID: 114719535544653782}
+  m_Layer: 0
+  m_Name: TestModePageBookkeep1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1818491205096953
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 224543174853732744}
+  - component: {fileID: 222500858600311091}
+  - component: {fileID: 114150181826399478}
+  m_Layer: 0
+  m_Name: RawImage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &224842999029341478
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1808181475158865}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 224543174853732744}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 1080, y: 1080}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &114719535544653782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1808181475158865}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39c419dae3035520a1b6de44e74a430e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  BaseFont: {fileID: 0}
+  TopMargin: 0.3
+  BottomMargin: 0.3
+  ItemTopLine: 2
+  LeftMargin: 0.3
+  LabelWidth: 0.275
+  RightMargin: 0.3
+  Titles:
+  - 稼働状況(1/3)
+  ItemNum: 0
+  _itemDefines:
+  - LineNumber: 0
+    Label: コイン1
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 1
+    Label: コイン2
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 2
+    Label: トータルコイン
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 4
+    Label: 電子マネー購入コイン
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 6
+    Label: コインクレジット
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 7
+    Label: 電子マネー購入クレジット
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 8
+    Label: サービスクレジット
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 9
+    Label: トータルクレジット
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  _opType: 4
+  NextPagePrefab: {fileID: 1430579474898540, guid: 5cf342a3953b7994fb879e292adb25c4, type: 2}
+  Parent: {fileID: 0}
+--- !u!224 &224543174853732744
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1818491205096953}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 1080, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 224842999029341478}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 1080, y: 0}
+  m_SizeDelta: {x: 1080, y: 1080}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &222500858600311091
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1818491205096953}
+  m_CullTransparentMesh: 0
+--- !u!114 &114150181826399478
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1818491205096953}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -98529514, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_Texture: {fileID: 0}
+  m_UVRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1

@@ -1,0 +1,44 @@
+using System;
+
+namespace Manager.MaiStudio
+{
+	[Serializable]
+	public enum ReleaseConditionTrackKind
+	{
+		None = 0,
+		MUSIC = 1,
+		FULLCOMBO = 2,
+		PEOPLE = 3,
+		RANK = 4,
+		COMBO = 5,
+		CHAIN = 6,
+		SYNC = 7,
+		DIFFICULTY = 8,
+		TITLE = 9,
+		PLATE = 10,
+		ICON = 11,
+		CHARASET = 12,
+		SATELLITE = 13,
+		MISS = 14,
+		TAP_SPEED1_SONIC = 15,
+		TOUCH_SPEED1_SONIC = 16,
+		SLIDE_SPEEDm1_SPEEDp1 = 17,
+		TODOHUKEN = 18,
+		RATING = 19,
+		RANK_WIN = 20,
+		RANK_LOSE = 21,
+		OTOMODACHI_WIN = 22,
+		OTOMODACHI_LOSE = 23,
+		DANNI = 24,
+		FRAME = 25,
+		MIRROR_MODE = 26,
+		TRACK_SKIP = 27,
+		DELUXE_SCORE = 28,
+		MUSIC_GENRE_SELECTED = 29,
+		MATCHING_FOR_TITLESETPLAYER = 30,
+		TITLESET_DP = 31,
+		PARTNER = 32,
+		MOVIE_BRIGHTNESS = 33,
+		CHARASET_DP = 34
+	}
+}

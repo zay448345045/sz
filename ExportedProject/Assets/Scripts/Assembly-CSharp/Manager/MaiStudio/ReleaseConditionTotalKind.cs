@@ -1,0 +1,34 @@
+using System;
+
+namespace Manager.MaiStudio
+{
+	[Serializable]
+	public enum ReleaseConditionTotalKind
+	{
+		None = 0,
+		MAI2DX_N_PLAY = 1,
+		MUSIC = 2,
+		DIFFICULTY = 3,
+		TODOHUKEN = 4,
+		TENPO = 5,
+		MUSIC_GROUP = 6,
+		N_PLAY = 7,
+		CHARA_KANYU = 8,
+		CHARA_KAISU = 9,
+		CHARA_KAKUSEI = 10,
+		MAP_CHARA_SIYOU = 11,
+		MAP_CHARA_KAKUSEI = 12,
+		MAP_KAIKIN = 13,
+		MAP_COMPLETE = 14,
+		NPC_OTOMODACHI_N_WIN = 15,
+		NPC_OTOMODACHI_N_REN_WIN = 16,
+		ZENKOKU_OTOMODACHI_N_WIN = 17,
+		ZENKOKU_OTOMODACHI_N_REN_WIN = 18,
+		MAP_KYORI = 19,
+		LOGIN_RENZOKU = 20,
+		LOGIN_RUIKEI = 21,
+		TODOHUKEN_SEIHA = 22,
+		TOTAL_CHARA_KAKUSEI = 23,
+		FULLCOMBO_COUNT = 24
+	}
+}

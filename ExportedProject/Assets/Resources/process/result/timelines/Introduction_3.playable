@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 337831424, guid: 6a10b2909283487f913b00d94cd3faf5, type: 3}
+  m_Name: Introduction_3
+  m_EditorClassIdentifier:
+  m_NextId: 0
+  m_Tracks:
+  - {fileID: 114039384813018961}
+  - {fileID: 114693342970834330}
+  - {fileID: 114521932079139654}
+  m_FixedDuration: 0
+  m_EditorSettings:
+    m_Framerate: 60
+  m_DurationMode: 0
+  m_Version: 0
+--- !u!114 &114039384813018961
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1544527758, guid: 6a10b2909283487f913b00d94cd3faf5, type: 3}
+  m_Name: Track Group
+  m_EditorClassIdentifier:
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename:
+  m_AnimClip: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children:
+  - {fileID: 11400000, guid: 33d45db853bdf0f4894a1861b414c859, type: 2}
+  - {fileID: 11400000, guid: 487fed4f70b34b948b60f98a0af57bcf, type: 2}
+  - {fileID: 11400000, guid: 8c00ee2f3502b6d4d92f8f182bf14fc4, type: 2}
+  - {fileID: 11400000, guid: 8d9d62c527443c5498615cd451924e66, type: 2}
+  - {fileID: 11400000, guid: 2a15d491c80bfa84aa3aa750e5e3e7f3, type: 2}
+  - {fileID: 11400000, guid: d6e3dd8612d5bde438ca6a1470c63dbf, type: 2}
+  - {fileID: 11400000, guid: aa5839309fab5b144b690bae05e24020, type: 2}
+  - {fileID: 11400000, guid: 98fdc7a3154ca114d894d0e9e5af9298, type: 2}
+  - {fileID: 11400000, guid: 6721009e7e88470479b3ee42d1007ab8, type: 2}
+  - {fileID: 11400000, guid: dc71b5a159510f441b12e7f8b34c01b7, type: 2}
+  - {fileID: 11400000, guid: e3661e6012fd48648a5ce3df0d0347b6, type: 2}
+  - {fileID: 11400000, guid: cf3fe6630abbf604ab51a12b849b5349, type: 2}
+  - {fileID: 11400000, guid: 62df8ca4d0e964d4abb3c179fd3642d1, type: 2}
+  m_Clips: []
+  m_Version: 2
+--- !u!114 &114693342970834330
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1544527758, guid: 6a10b2909283487f913b00d94cd3faf5, type: 3}
+  m_Name: DXScore
+  m_EditorClassIdentifier:
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename:
+  m_AnimClip: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children:
+  - {fileID: 11400000, guid: d583e74c01481784291b66a345fb20e6, type: 2}
+  m_Clips: []
+  m_Version: 2
+--- !u!114 &114521932079139654
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1544527758, guid: 6a10b2909283487f913b00d94cd3faf5, type: 3}
+  m_Name: NaviChara
+  m_EditorClassIdentifier:
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename:
+  m_AnimClip: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children:
+  - {fileID: 11400000, guid: 18887961d88dc6d499744766cd5cc85d, type: 2}
+  - {fileID: 11400000, guid: 908c23a78fad8df46ab9ef034f19ba11, type: 2}
+  m_Clips: []
+  m_Version: 2

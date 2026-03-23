@@ -1,0 +1,98 @@
+using System;
+using System.Runtime.InteropServices;
+
+namespace AMDaemon
+{
+	public sealed class NetworkTestInfo
+	{
+		private IntPtr Pointer { get; set; }
+
+		public bool IsRunning
+		{
+			get
+			{
+				return Api.Call(Pointer, Api.NetworkTestInfo_isRunning);
+			}
+		}
+
+		public bool IsCompleted
+		{
+			get
+			{
+				return Api.Call(Pointer, Api.NetworkTestInfo_isCompleted);
+			}
+		}
+
+		public int AvailableItemCount
+		{
+			get
+			{
+				return AvailableItems.Count;
+			}
+		}
+
+		public LazyCollection<NetworkTestItem> AvailableItems { get; private set; }
+
+		public int Hops
+		{
+			get
+			{
+				return Api.Call(Pointer, Api.NetworkTestInfo_getHops);
+			}
+		}
+
+		public ErrorInfo ErrorInfo { get; private set; }
+
+		public static string GetBusyStatusText(bool blink)
+		{
+			return Marshal.PtrToStringUni(Api.NetworkTestInfo_getBusyStatusText(blink));
+		}
+
+		public static string GetBusyStatusText()
+		{
+			return GetBusyStatusText(true);
+		}
+
+		internal NetworkTestInfo(IntPtr pointer)
+		{
+			Pointer = pointer;
+			AvailableItems = new LazyCollection<NetworkTestItem>(() => Api.Call(pointer, Api.NetworkTestInfo_getAvailableItemCount), (int index) => Api.Call(pointer, index, Api.NetworkTestInfo_getAvailableItem), false);
+			ErrorInfo = new ErrorInfo(Api.Call(pointer, Api.NetworkTestInfo_getErrorInfo));
+		}
+
+		public bool IsAvailableItem(NetworkTestItem item)
+		{
+			return Api.Call(Pointer, item, Api.NetworkTestInfo_isAvailableItem);
+		}
+
+		public NetworkTestState GetState(NetworkTestItem item)
+		{
+			return Api.Call(Pointer, item, Api.NetworkTestInfo_getState);
+		}
+
+		public bool IsBusy(NetworkTestItem item)
+		{
+			return Api.Call(Pointer, item, Api.NetworkTestInfo_isBusy);
+		}
+
+		public bool IsDone(NetworkTestItem item)
+		{
+			return Api.Call(Pointer, item, Api.NetworkTestInfo_isDone);
+		}
+
+		public TestResult GetResult(NetworkTestItem item)
+		{
+			return Api.Call(Pointer, item, Api.NetworkTestInfo_getResult);
+		}
+
+		public string GetStatusText(NetworkTestItem item, bool blinkBusy)
+		{
+			return Marshal.PtrToStringUni(Api.Call(() => Api.NetworkTestInfo_getStatusText(Pointer, item, blinkBusy)));
+		}
+
+		public string GetStatusText(NetworkTestItem item)
+		{
+			return GetStatusText(item, true);
+		}
+	}
+}

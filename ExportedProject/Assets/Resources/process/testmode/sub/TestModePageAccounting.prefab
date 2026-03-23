@@ -1,0 +1,232 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1563044192777054
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 224464180633370492}
+  - component: {fileID: 114975603970033195}
+  m_Layer: 0
+  m_Name: TestModePageAccounting
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1687879409226313
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 224687587579425025}
+  - component: {fileID: 222370559970255085}
+  - component: {fileID: 114788038656504670}
+  m_Layer: 0
+  m_Name: RawImage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &224464180633370492
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1563044192777054}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 224687587579425025}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 1080, y: 1080}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &114975603970033195
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1563044192777054}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 785c1f40d2e14238c9a88a10cc4c29d7, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  BaseFont: {fileID: 0}
+  TopMargin: 0.3
+  BottomMargin: 0.3
+  ItemTopLine: 2
+  LeftMargin: 0.25
+  LabelWidth: 0.25
+  RightMargin: 0.275
+  Titles:
+  - ALL.Net課金ログ
+  ItemNum: 0
+  _itemDefines:
+  - LineNumber: 0
+    Label: アカウント種別
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 1
+    Label: アカウント状態
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 3
+    Label: プレイ履歴
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 4
+    Label: ----/--
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 5
+    Label: ----/--
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 6
+    Label: ----/--
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 8
+    Label: 締め処理情報
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 9
+    Label: '　締め処理情報１'
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 10
+    Label: '　締め処理情報２'
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 20
+    Label:
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 24
+    Label: ALL.Netシステム警告表示
+    IsSelectable: 1
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 26
+    Label: 終了
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 1
+    IsDefaultSelection: 1
+  _opType: 1
+  NextPagePrefab: {fileID: 0}
+  Parent: {fileID: 0}
+--- !u!224 &224687587579425025
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1687879409226313}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 1080, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 224464180633370492}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 1080, y: 0}
+  m_SizeDelta: {x: 1080, y: 1080}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &222370559970255085
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1687879409226313}
+  m_CullTransparentMesh: 0
+--- !u!114 &114788038656504670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1687879409226313}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -98529514, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_Texture: {fileID: 0}
+  m_UVRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1

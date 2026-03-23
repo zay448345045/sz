@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1863540579301891
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4874086172103331}
+  - component: {fileID: 114302311893723390}
+  m_Layer: 0
+  m_Name: SlideLane
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4874086172103331
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1863540579301891}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114302311893723390
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1863540579301891}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ebde581a13d2fd31e2d14ff1df752e6, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _arrowPrefub: {fileID: 1836924544376667, guid: 944e7fbffbc906e498c738d945569aed, type: 2}
+  _breakArrowPrefub: {fileID: 1775493549251137, guid: 0adfaf224dd62494595f3092d6e2367d, type: 2}
+  _starPrefub: {fileID: 1928810629928207, guid: cd934db9b04bed5479b0776f89854c0e, type: 2}
+  _breakStarPrefub: {fileID: 1461437765424825, guid: 73fc35dd506916c47bf4dac485a825c7, type: 2}

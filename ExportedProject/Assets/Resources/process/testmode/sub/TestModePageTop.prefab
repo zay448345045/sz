@@ -1,0 +1,320 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1921026275911912
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 224445941507787874}
+  - component: {fileID: 114230543283386900}
+  m_Layer: 0
+  m_Name: TestModePageTop
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1116239885956195
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 224880642805969968}
+  - component: {fileID: 222108692053491371}
+  - component: {fileID: 114492098013700451}
+  m_Layer: 0
+  m_Name: RawImage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &224445941507787874
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1921026275911912}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 224880642805969968}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 1080, y: 1080}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &114230543283386900
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1921026275911912}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c1143def6d9b2b02e98ffaa588e8500, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  BaseFont: {fileID: 11400000, guid: e9b2ee2518433d746946cbcef27bb1ab, type: 2}
+  TopMargin: 0.3
+  BottomMargin: 0.3
+  ItemTopLine: 2
+  LeftMargin: 0.4
+  LabelWidth: 0.25
+  RightMargin: 0
+  Titles:
+  - ゲームテストメニュー
+  ItemNum: 0
+  _itemDefines:
+  - LineNumber: 0
+    Label: 稼働状況
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1808181475158865, guid: 268fbf1b671e17d4e8428ec0f8f55c31, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 1
+    Label: 入力テスト
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1607867125412167, guid: 9e5fb75970d66d347a4a5f09e57da3f0, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 2
+    Label: 出力テスト
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1049954932994750, guid: 413b0edc44fa8e549adfb0a19e22fa50, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 3
+    Label: モニターテスト
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1025295549821284, guid: 812bafd66d3c3994aac7fb41a16ad103, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 4
+    Label: タッチパネルテスト
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1992506100794803, guid: bf62c647c3a7ee645a32dca7e595dc8f, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 5
+    Label: カメラテスト
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1985143929659271, guid: 1b4ddb2fa69d4b946966bdf6e4bb2598, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 6
+    Label: ゲーム設定
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1183804708412550, guid: fe47a6d6005c66948887eab617cb792e, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 7
+    Label: ゲームシステム情報
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1222120014074258, guid: f81e7942c64bcaf4c871668c508adedf, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 8
+    Label: Aimeカードリーダーテスト
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1614058920585167, guid: c7de7ddc4d7e9e94cb9f5f8ad0487a24, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 9
+    Label: 閉店設定
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1304903423000563, guid: a622d1224fdbca5468ae65d2f5e45452, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 10
+    Label: ネットワークテスト
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1122022705636163, guid: 3cf936cb558ff75418f522811c9ccf09, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 11
+    Label: 電子決済情報
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1002316538125674, guid: 86bed2fcc8fde024c83cdf952e140521, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 12
+    Label: VFD表示テスト
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1856712695304795, guid: 3515246e489158941b9495cc1fca5a41, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 13
+    Label: ALL.Net課金ログ
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1563044192777054, guid: b6d969e0641e2a047ae505fa3f08ceb3, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 14
+    Label: ALL.Netダウンロード状況
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1152580801693381, guid: bfab05f453f34e24d97c45a22596eb49, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 15
+    Label: バックアップデータクリア
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1970714682524245, guid: 88c82416a7ee66a4aa8be3f50d8181b4, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 16
+    Label: システムテスト
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1314597873453424, guid: 03133107f3556374888f0c14465e2c58, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 17
+    Label: 配信サーバ設定
+    IsSelectable: 0
+    HasValueField: 1
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 20
+    Label: デバッグ：サウンドテスト
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1432941797931054, guid: 593e3c6c54f96f6428a1cbe2b7981e69, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 21
+    Label: デバッグ：Ini編集
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1409284951476363, guid: 6b4b34ba67c308942b868af0d8974e01, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 22
+    Label: デバッグ：イベント設定
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1435868781286414, guid: cb0a3edfdf7fe07478634de5746833d4, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 23
+    Label: デバッグ：LED調光
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 1286228801776923, guid: e2af2017e0199fc4fb211dd6733793e9, type: 2}
+    IsFinishOnSelect: 0
+    IsDefaultSelection: 0
+  - LineNumber: 26
+    Label: 終了
+    IsSelectable: 1
+    HasValueField: 0
+    NumValueField: 0
+    NextPagePrefab: {fileID: 0}
+    IsFinishOnSelect: 1
+    IsDefaultSelection: 1
+  _opType: 1
+  NextPagePrefab: {fileID: 0}
+  Parent: {fileID: 0}
+--- !u!224 &224880642805969968
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1116239885956195}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 1080, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 224445941507787874}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 1080, y: 0}
+  m_SizeDelta: {x: 1080, y: 1080}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &222108692053491371
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1116239885956195}
+  m_CullTransparentMesh: 0
+--- !u!114 &114492098013700451
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1116239885956195}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -98529514, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_Texture: {fileID: 0}
+  m_UVRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1

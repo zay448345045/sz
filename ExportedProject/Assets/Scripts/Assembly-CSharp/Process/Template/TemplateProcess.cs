@@ -1,0 +1,76 @@
+using Monitor.Template;
+using UnityEngine;
+
+namespace Process.Template
+{
+	public class TemplateProcess : ProcessBase
+	{
+		private enum TemplateState : byte
+		{
+			Wait = 0,
+			Released = 1
+		}
+
+		private TemplateMonitor[] _monitors;
+
+		private TemplateState _state;
+
+		public TemplateProcess(ProcessDataContainer dataContainer)
+			: base(dataContainer)
+		{
+		}
+
+		public override void OnAddProcess()
+		{
+		}
+
+		public override void OnRelease()
+		{
+			if (_monitors == null)
+			{
+				return;
+			}
+			for (int i = 0; i < _monitors.Length; i++)
+			{
+				if (_monitors[i] != null)
+				{
+					Object.Destroy(_monitors[i].gameObject);
+				}
+			}
+		}
+
+		public override void OnStart()
+		{
+			GameObject prefs = Resources.Load<GameObject>("Process/Template/TemplateProcess");
+			_monitors = new TemplateMonitor[2]
+			{
+				CreateInstanceAndSetParent(prefs, container.LeftMonitor).GetComponent<TemplateMonitor>(),
+				CreateInstanceAndSetParent(prefs, container.RightMonitor).GetComponent<TemplateMonitor>()
+			};
+			for (int i = 0; i < _monitors.Length; i++)
+			{
+				_monitors[i].Initialize(i, true);
+			}
+			container.processManager.NotificationFadeIn();
+		}
+
+		public override void OnUpdate()
+		{
+			base.OnUpdate();
+			if (_state == TemplateState.Wait)
+			{
+				_state = TemplateState.Released;
+				container.processManager.AddProcess(new FadeProcess(container, this, new AdvertiseProcess(container)), 50);
+				container.processManager.SetVisibleTimers(false);
+			}
+		}
+
+		protected override void UpdateInput(int monitorId)
+		{
+		}
+
+		public override void OnLateUpdate()
+		{
+		}
+	}
+}

@@ -1,0 +1,277 @@
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Linq;
+using MAI2.Util;
+using Manager.MaiStudio;
+using Manager.UserDatas;
+using Net.VO.Mai2;
+
+namespace Manager.Achieve
+{
+	public class CollectionAchieve : Singleton<CollectionAchieve>
+	{
+		private readonly Func<int, object, ReleaseConditions, bool>[] _checks;
+
+		private ILookup<int, KeyValuePair<int, PlateData>> _srcPlates;
+
+		private ILookup<int, KeyValuePair<int, TitleData>> _srcTitles;
+
+		private ILookup<int, KeyValuePair<int, IconData>> _srcIcons;
+
+		private ILookup<int, KeyValuePair<int, PartnerData>> _srcPartners;
+
+		private ILookup<int, KeyValuePair<int, FrameData>> _srcFrames;
+
+		private Tuple<int[], Dictionary<int, ReleaseConditions>>[] _condsPlate;
+
+		private Tuple<int[], Dictionary<int, ReleaseConditions>>[] _condsTitle;
+
+		private Tuple<int[], Dictionary<int, ReleaseConditions>>[] _condsIcon;
+
+		private Tuple<int[], Dictionary<int, ReleaseConditions>>[] _condsPartner;
+
+		private Tuple<int[], Dictionary<int, ReleaseConditions>>[] _condsFrame;
+
+		private UserData _userData;
+
+		private AchieveTrackData _track;
+
+		private AchieveCreditData _credit;
+
+		private AchieveTotalData _total;
+
+		private UserData _checkUserData;
+
+		private AchieveTotalData _checkTotal;
+
+		public CollectionAchieve()
+		{
+			_checks = new Func<int, object, ReleaseConditions, bool>[3]
+			{
+				AchieveTrack.Checks,
+				AchieveCredit.Checks,
+				AchieveTotal.Checks
+			};
+		}
+
+		public void Configure()
+		{
+			_srcPlates = Singleton<DataManager>.Instance.GetPlates().Where(delegate(KeyValuePair<int, PlateData> i)
+			{
+				KeyValuePair<int, PlateData> keyValuePair = i;
+				return keyValuePair.Value.relConds.GetItemConditions().Any((ReleaseItemConditions j) => j.kindTrack != ReleaseConditionTrackKind.None || j.kindCredit != ReleaseConditionCreditKind.None || j.kindTotal != ReleaseConditionTotalKind.None);
+			}).ToLookup((KeyValuePair<int, PlateData> i) => i.Value.eventName.id);
+			_srcTitles = Singleton<DataManager>.Instance.GetTitles().Where(delegate(KeyValuePair<int, TitleData> i)
+			{
+				KeyValuePair<int, TitleData> keyValuePair = i;
+				return keyValuePair.Value.relConds.GetItemConditions().Any((ReleaseItemConditions j) => j.kindTrack != ReleaseConditionTrackKind.None || j.kindCredit != ReleaseConditionCreditKind.None || j.kindTotal != ReleaseConditionTotalKind.None);
+			}).ToLookup((KeyValuePair<int, TitleData> i) => i.Value.eventName.id);
+			_srcIcons = Singleton<DataManager>.Instance.GetIcons().Where(delegate(KeyValuePair<int, IconData> i)
+			{
+				KeyValuePair<int, IconData> keyValuePair = i;
+				return keyValuePair.Value.relConds.GetItemConditions().Any((ReleaseItemConditions j) => j.kindTrack != ReleaseConditionTrackKind.None || j.kindCredit != ReleaseConditionCreditKind.None || j.kindTotal != ReleaseConditionTotalKind.None);
+			}).ToLookup((KeyValuePair<int, IconData> i) => i.Value.eventName.id);
+			_srcPartners = Singleton<DataManager>.Instance.GetPartners().Where(delegate(KeyValuePair<int, PartnerData> i)
+			{
+				KeyValuePair<int, PartnerData> keyValuePair = i;
+				return keyValuePair.Value.relConds.GetItemConditions().Any((ReleaseItemConditions j) => j.kindTrack != ReleaseConditionTrackKind.None || j.kindCredit != ReleaseConditionCreditKind.None || j.kindTotal != ReleaseConditionTotalKind.None);
+			}).ToLookup((KeyValuePair<int, PartnerData> i) => i.Value.eventName.id);
+			_srcFrames = Singleton<DataManager>.Instance.GetFrames().Where(delegate(KeyValuePair<int, FrameData> i)
+			{
+				KeyValuePair<int, FrameData> keyValuePair = i;
+				return keyValuePair.Value.relConds.GetItemConditions().Any((ReleaseItemConditions j) => j.kindTrack != ReleaseConditionTrackKind.None || j.kindCredit != ReleaseConditionCreditKind.None || j.kindTotal != ReleaseConditionTotalKind.None);
+			}).ToLookup((KeyValuePair<int, FrameData> i) => i.Value.eventName.id);
+		}
+
+		public void Initialize()
+		{
+			if (!GameManager.IsEventMode)
+			{
+				Stopwatch stopwatch = new Stopwatch();
+				stopwatch.Start();
+				Dictionary<int, object> src = _srcPlates.Where((IGrouping<int, KeyValuePair<int, PlateData>> i) => Singleton<EventManager>.Instance.IsOpenEvent(i.Key)).SelectMany((IGrouping<int, KeyValuePair<int, PlateData>> i) => i).ToDictionary((Func<KeyValuePair<int, PlateData>, int>)((KeyValuePair<int, PlateData> i) => i.Key), (Func<KeyValuePair<int, PlateData>, object>)((KeyValuePair<int, PlateData> i) => i.Value));
+				Dictionary<int, object> src2 = _srcTitles.Where((IGrouping<int, KeyValuePair<int, TitleData>> i) => Singleton<EventManager>.Instance.IsOpenEvent(i.Key)).SelectMany((IGrouping<int, KeyValuePair<int, TitleData>> i) => i).ToDictionary((Func<KeyValuePair<int, TitleData>, int>)((KeyValuePair<int, TitleData> i) => i.Key), (Func<KeyValuePair<int, TitleData>, object>)((KeyValuePair<int, TitleData> i) => i.Value));
+				Dictionary<int, object> src3 = _srcIcons.Where((IGrouping<int, KeyValuePair<int, IconData>> i) => Singleton<EventManager>.Instance.IsOpenEvent(i.Key)).SelectMany((IGrouping<int, KeyValuePair<int, IconData>> i) => i).ToDictionary((Func<KeyValuePair<int, IconData>, int>)((KeyValuePair<int, IconData> i) => i.Key), (Func<KeyValuePair<int, IconData>, object>)((KeyValuePair<int, IconData> i) => i.Value));
+				Dictionary<int, object> src4 = _srcPartners.Where((IGrouping<int, KeyValuePair<int, PartnerData>> i) => Singleton<EventManager>.Instance.IsOpenEvent(i.Key)).SelectMany((IGrouping<int, KeyValuePair<int, PartnerData>> i) => i).ToDictionary((Func<KeyValuePair<int, PartnerData>, int>)((KeyValuePair<int, PartnerData> i) => i.Key), (Func<KeyValuePair<int, PartnerData>, object>)((KeyValuePair<int, PartnerData> i) => i.Value));
+				Dictionary<int, object> src5 = _srcFrames.Where((IGrouping<int, KeyValuePair<int, FrameData>> i) => Singleton<EventManager>.Instance.IsOpenEvent(i.Key)).SelectMany((IGrouping<int, KeyValuePair<int, FrameData>> i) => i).ToDictionary((Func<KeyValuePair<int, FrameData>, int>)((KeyValuePair<int, FrameData> i) => i.Key), (Func<KeyValuePair<int, FrameData>, object>)((KeyValuePair<int, FrameData> i) => i.Value));
+				_condsPlate = ToTable(ToConditions(src, (object i) => ((PlateData)((KeyValuePair<int, object>)i).Value).relConds));
+				_condsTitle = ToTable(ToConditions(src2, (object i) => ((TitleData)((KeyValuePair<int, object>)i).Value).relConds));
+				_condsIcon = ToTable(ToConditions(src3, (object i) => ((IconData)((KeyValuePair<int, object>)i).Value).relConds));
+				_condsPartner = ToTable(ToConditions(src4, (object i) => ((PartnerData)((KeyValuePair<int, object>)i).Value).relConds));
+				_condsFrame = ToTable(ToConditions(src5, (object i) => ((FrameData)((KeyValuePair<int, object>)i).Value).relConds));
+				stopwatch.Stop();
+			}
+		}
+
+		private static Tuple<int[], Dictionary<int, ReleaseConditions>>[] ToTable(IEnumerable<Dictionary<int, ReleaseConditions>> src)
+		{
+			return src.Select((Dictionary<int, ReleaseConditions> i) => new Tuple<int[], Dictionary<int, ReleaseConditions>>(i.Keys.ToArray(), i)).ToArray();
+		}
+
+		private static IEnumerable<Dictionary<int, ReleaseConditions>> ToConditions(Dictionary<int, object> src, Func<object, ReleaseConditions> func)
+		{
+			IEnumerable<IGrouping<ReleaseConditionCategory, KeyValuePair<int, object>>> enumerable = from i in src
+				group i by func(i).category;
+			Dictionary<int, ReleaseConditions>[] array = new Dictionary<int, ReleaseConditions>[3]
+			{
+				new Dictionary<int, ReleaseConditions>(),
+				new Dictionary<int, ReleaseConditions>(),
+				new Dictionary<int, ReleaseConditions>()
+			};
+			foreach (IGrouping<ReleaseConditionCategory, KeyValuePair<int, object>> item in enumerable)
+			{
+				array[(int)item.Key] = item.ToDictionary((KeyValuePair<int, object> i) => i.Key, (KeyValuePair<int, object> i) => func(i));
+			}
+			return array;
+		}
+
+		public void BuildParameter(int index, ReleaseConditionCategory category)
+		{
+			_userData = Singleton<UserDataManager>.Instance.GetUserData(index);
+			switch (category)
+			{
+			case ReleaseConditionCategory.Track:
+				_track = AchieveTrackData.Create(index);
+				break;
+			case ReleaseConditionCategory.Credit:
+				_credit = AchieveCreditData.Create(index);
+				break;
+			case ReleaseConditionCategory.Total:
+				_total = AchieveTotalData.Create(index);
+				break;
+			}
+		}
+
+		public int[] CheckNewPlate(ReleaseConditionCategory category)
+		{
+			return CheckConditions(ItemKind.Plate, category, (from i in _userData.PlateList
+				where i.stock != 0
+				select i.itemId).ToList());
+		}
+
+		public int[] CheckNewTitle(ReleaseConditionCategory category)
+		{
+			return CheckConditions(ItemKind.Title, category, (from i in _userData.TitleList
+				where i.stock != 0
+				select i.itemId).ToList());
+		}
+
+		public int[] CheckNewIcon(ReleaseConditionCategory category)
+		{
+			return CheckConditions(ItemKind.Icon, category, (from i in _userData.IconList
+				where i.stock != 0
+				select i.itemId).ToList());
+		}
+
+		public int[] CheckNewPartner(ReleaseConditionCategory category)
+		{
+			return CheckConditions(ItemKind.Partner, category, (from i in _userData.PartnerList
+				where i.stock != 0
+				select i.itemId).ToList());
+		}
+
+		public int[] CheckNewFrame(ReleaseConditionCategory category)
+		{
+			return CheckConditions(ItemKind.Frame, category, (from i in _userData.FrameList
+				where i.stock != 0
+				select i.itemId).ToList());
+		}
+
+		private int[] CheckConditions(ItemKind kind, ReleaseConditionCategory category, IEnumerable<int> items)
+		{
+			Tuple<int[], Dictionary<int, ReleaseConditions>> table;
+			switch (kind)
+			{
+			case ItemKind.Plate:
+				table = _condsPlate[(int)category];
+				break;
+			case ItemKind.Title:
+				table = _condsTitle[(int)category];
+				break;
+			case ItemKind.Icon:
+				table = _condsIcon[(int)category];
+				break;
+			case ItemKind.Partner:
+				table = _condsPartner[(int)category];
+				break;
+			case ItemKind.Frame:
+				table = _condsFrame[(int)category];
+				break;
+			default:
+				return Array.Empty<int>();
+			}
+			return (from i in table.Item1.Except(items)
+				where Check(i, category, table.Item2[i])
+				select i).ToArray();
+		}
+
+		private bool Check(int id, ReleaseConditionCategory category, ReleaseConditions conds)
+		{
+			switch (category)
+			{
+			case ReleaseConditionCategory.Track:
+				return _checks[(int)category](id, _track, conds);
+			case ReleaseConditionCategory.Credit:
+				return _checks[(int)category](id, _credit, conds);
+			case ReleaseConditionCategory.Total:
+				return _checks[(int)category](id, _total, conds);
+			default:
+				return false;
+			}
+		}
+
+		public void CheckBuildParameter(int index)
+		{
+			_checkUserData = Singleton<UserDataManager>.Instance.GetUserData(index);
+			_checkTotal = AchieveTotalData.Create(index);
+		}
+
+		public int[] CheckDeprivateItems(ItemKind kind)
+		{
+			switch (kind)
+			{
+			case ItemKind.Plate:
+				return DeprivationCheck(kind, _checkUserData.PlateList.Select((Manager.UserDatas.UserItem i) => i.itemId).ToList());
+			case ItemKind.Title:
+				return DeprivationCheck(kind, _checkUserData.TitleList.Select((Manager.UserDatas.UserItem i) => i.itemId).ToList());
+			case ItemKind.Icon:
+				return DeprivationCheck(kind, _checkUserData.IconList.Select((Manager.UserDatas.UserItem i) => i.itemId).ToList());
+			case ItemKind.Partner:
+				return DeprivationCheck(kind, _checkUserData.PartnerList.Select((Manager.UserDatas.UserItem i) => i.itemId).ToList());
+			case ItemKind.Frame:
+				return DeprivationCheck(kind, _checkUserData.FrameList.Select((Manager.UserDatas.UserItem i) => i.itemId).ToList());
+			default:
+				return Array.Empty<int>();
+			}
+		}
+
+		private int[] DeprivationCheck(ItemKind kind, IEnumerable<int> items)
+		{
+			Tuple<int[], Dictionary<int, ReleaseConditions>> table;
+			switch (kind)
+			{
+			case ItemKind.Plate:
+				table = _condsPlate[2];
+				break;
+			case ItemKind.Title:
+				table = _condsTitle[2];
+				break;
+			case ItemKind.Icon:
+				table = _condsIcon[2];
+				break;
+			case ItemKind.Partner:
+				table = _condsPartner[2];
+				break;
+			case ItemKind.Frame:
+				table = _condsFrame[2];
+				break;
+			default:
+				return Array.Empty<int>();
+			}
+			return (from i in table.Item1.Intersect(items)
+				where !_checks[2](i, _checkTotal, table.Item2[i])
+				select i).ToArray();
+		}
+	}
+}

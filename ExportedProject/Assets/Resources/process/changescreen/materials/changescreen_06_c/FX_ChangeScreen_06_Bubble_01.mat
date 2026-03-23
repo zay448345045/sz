@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: FX_ChangeScreen_06_Bubble_01
+  m_Shader: {fileID: 4800000, guid: 7a97cc50a9a9a7442b0096e22c43d6c2, type: 3}
+  m_ShaderKeywords: ETC1_EXTERNAL_ALPHA _CIRCLETRANSITION_ON _PATTERNMASKREVERSE_ON _PATTERNMASK_ON
+  m_LightmapFlags: 0
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+      _ChangeShape: 0
+      _CircleTransition: 1
+      _ColorReverse: 0
+      _Direction: 0
+      _DotCount: 20
+      _DotNum: 20
+      _DotSize: 26.5
+      _FillAmount: 1
+      _GradationThickness: 0.813
+      _HalftoneCount: 3
+      _HalftoneDirection: 0
+      _HalftoneFillAmount: -1
+      _HalftoneRange: 0.5
+      _HalftoneScaleReverse: 0
+      _HalftoneTransition: -0.078
+      _HarftoneRange: 0.813
+      _PatternMask: 1
+      _PatternMaskReverse: 1
+      _Speed: 0
+      _TogglePattern: 0
+      _Transition: -0.068
+      _TransitionAngle: 90
+      _TransitionDirection: 90
+      _UseRampTex: 0
+      _UseTexture: 0
+      _WaFillAmount: 0.71
+      _WaterLevel: 1
+      _WaveAngle: 0
+      _WaveCount: 25
+      _WaveDirection: 0
+      _WaveEdgeLerp: 0.1
+      _WaveFillAmount: -1
+      _WaveHeight: 1.5
+      _WaveReverse: 0
+      _WaveSpeed: 0
+      __dirty: 0
+    m_Colors:
+      _BGColor: {r: 0.05490196, g: 0.23921569, b: 0.49411765, a: 1}
+      _DotBGColor: {r: 0.48235294, g: 0.8784314, b: 0.7137255, a: 1}
+      _DotColor: {r: 0.99607843, g: 0.5137255, b: 0.54509807, a: 1}
+      _HalftoneBGColor: {r: 0.22352941, g: 0.8509804, b: 0.53333336, a: 1}
+      _HalftoneColor: {r: 1, g: 1, b: 1, a: 1}
