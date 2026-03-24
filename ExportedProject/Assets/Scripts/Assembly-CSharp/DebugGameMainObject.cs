@@ -90,12 +90,12 @@ public class DebugGameMainObject : MonoBehaviour
 
 	private bool isInitialized;
 
-	[DllImport("PreLoad")]
-	private static extern void datasec_preload();
+	// [DllImport("PreLoad")]
+	// private static extern void datasec_preload();
 
 	private void Awake()
 	{
-		datasec_preload();
+		// datasec_preload();
 		Singleton<SystemConfig>.Instance.initialize();
 		InitializeCriGameObject();
 		SingletonStateMachine<AmManager, AmManager.EState>.Instance.Initialize();

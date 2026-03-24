@@ -39,6 +39,10 @@ namespace Main
 
 		private bool _createError;
 
+		private bool _viewportNotInitialized = true;
+
+		public Camera _maincam, _subcam;
+
 		public GameMain()
 		{
 			_processManager = new ProcessManager(ExceptionHandler);
@@ -47,6 +51,58 @@ namespace Main
 		public void Initialize()
 		{
 			MAI2System.Path.CreateFolder();
+		}
+
+		public bool RotationLocked = true;
+		public float RotationAngle = 0;
+
+		private int _current_cx, _current_cy;
+		private bool _subActive = true;
+
+		private void ResizeViewport(int cx, int cy)
+		{
+			// Set camera based on window size
+			int sub_size = _subActive ? 450 : 0;
+			float x_scale = 1f * cy / (1080 + sub_size) * 1080 / cx;
+			int sub_h, sub_y, main_h, main_y;
+			if (x_scale < 1)
+			{
+				// not enough height
+				sub_h = cy * sub_size / (1080 + sub_size);
+				sub_y = cy - sub_h;
+				main_h = cy * 1080 / (1080 + sub_size);
+				main_y = 0;
+			}
+			else
+			{
+				x_scale = 1;
+				sub_h = cx * sub_size / 1080;
+				sub_y = cy - sub_h;
+				main_h = cx;
+				main_y = (cy - sub_h) / 2 - main_h / 2;
+			}
+			_maincam.rect = new Rect((1f - x_scale) / 2f, 1f * main_y / cy, x_scale, 1f * main_h / cy);
+			_subcam.rect = new Rect((1f - x_scale) / 2f, 1f * sub_y / cy, x_scale, 1f * sub_h / cy);
+
+			_maincam.orthographicSize = Singleton<SystemConfig>.Instance.config.CameraSize;
+
+			_subcam.transform.position = _subActive ? new Vector3(-540, 735, -20) : new Vector3(540, 240, -20);
+			_subcam.orthographicSize = _subActive ? 225 : 1;
+
+			_current_cx = cx;
+			_current_cy = cy;
+		}
+
+		public void ToggleSubMonitor()
+		{
+			_subActive = !_subActive;
+			ResizeViewport(Screen.width, Screen.height);
+		}
+
+		public void RotationReset()
+		{
+			RotationLocked = true;
+			_maincam.transform.localRotation = Quaternion.identity;
 		}
 
 		public void LateInitialize(MonoBehaviour gameMainObject, Transform left, Transform right)

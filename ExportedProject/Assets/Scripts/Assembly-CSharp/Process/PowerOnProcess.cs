@@ -109,7 +109,7 @@ namespace Process
 					_monitors[i].Initialize(i, true);
 				}
 				container.assetManager.Initialize();
-				Singleton<SlideManager>.Instance.Initialize(Application.streamingAssetsPath + "/Table/slide/");
+				Singleton<SlideManager>.Instance.Initialize(MAI2System.Path.streamingAssetsPath + "/Table/slide/");
 				GameNoteImageContainer.Initialize();
 				GameParticleContainer.Initialize();
 				GameNotePrefabContainer.Initialize();

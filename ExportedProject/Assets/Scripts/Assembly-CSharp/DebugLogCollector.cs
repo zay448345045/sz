@@ -28,7 +28,7 @@ public class DebugLogCollector
 
 	public int LoadCounter()
 	{
-		FrameCount = int.Parse(File.ReadAllLines(Application.dataPath + "/CounterText.txt")[0]);
+		FrameCount = int.Parse(File.ReadAllLines(Application.persistentDataPath + "/CounterText.txt")[0]);
 		return FrameCount;
 	}
 
@@ -39,7 +39,7 @@ public class DebugLogCollector
 
 	public void SaveLog()
 	{
-		StreamWriter streamWriter = new StreamWriter(Application.dataPath + "/DebugLog.txt", true);
+		StreamWriter streamWriter = new StreamWriter(Application.persistentDataPath + "/DebugLog.txt", true);
 		string text = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
 		try
 		{
@@ -54,7 +54,7 @@ public class DebugLogCollector
 	private void SaveFrameCounter()
 	{
 		FrameCount++;
-		StreamWriter streamWriter = new StreamWriter(Application.dataPath + "/CounterText.txt", false);
+		StreamWriter streamWriter = new StreamWriter(Application.persistentDataPath + "/CounterText.txt", false);
 		try
 		{
 			streamWriter.WriteLine(FrameCount);

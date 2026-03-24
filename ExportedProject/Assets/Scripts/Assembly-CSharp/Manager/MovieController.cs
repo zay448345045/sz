@@ -216,7 +216,7 @@ namespace Manager
 			string text = string.Format(Singleton<OptionDataManager>.Instance.GetMovieDataPath(movieName) + ".dat");
 			if (!File.Exists(text))
 			{
-				text = Application.streamingAssetsPath + "/A000/MovieData/dummy.dat";
+				text = MAI2System.Path.streamingAssetsPath + "/A000/MovieData/dummy.dat";
 			}
 			return text;
 		}

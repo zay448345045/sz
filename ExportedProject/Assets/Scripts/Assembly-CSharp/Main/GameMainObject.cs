@@ -33,7 +33,7 @@ namespace Main
 
 		private Transform _criParent;
 
-		private GameMain main;
+		public GameMain main;
 
 		private GUIStyle debugStyle;
 
@@ -49,13 +49,13 @@ namespace Main
 
 		private bool _isinitialize;
 
-		[DllImport("PreLoad")]
-		private static extern void datasec_preload();
+		// [DllImport("PreLoad")]
+		// private static extern void datasec_preload();
 
 		private void Awake()
 		{
-			datasec_preload();
-			UnityEngine.Debug.unityLogger.logEnabled = false;
+			// datasec_preload();
+			// UnityEngine.Debug.unityLogger.logEnabled = false;
 			Singleton<SystemConfig>.Instance.initialize();
 			InitializeCriGameObject();
 			SingletonStateMachine<AmManager, AmManager.EState>.Instance.Initialize();
@@ -229,7 +229,7 @@ namespace Main
 				yield return null;
 			}
 			yield return new WaitForEndOfFrame();
-			string text = Application.dataPath + "/../ScreenShot/";
+			string text = Application.persistentDataPath + "/ScreenShot/";
 			string filename = text + finename;
 			if (!Directory.Exists(text))
 			{
@@ -245,7 +245,7 @@ namespace Main
 				yield return null;
 			}
 			yield return new WaitForEndOfFrame();
-			string text = Application.dataPath + "/../ScreenShot/";
+			string text = Application.persistentDataPath + "/ScreenShot/";
 			string path = text + finename;
 			RenderTexture temporary = RenderTexture.GetTemporary(2160, 1920, 24);
 			Camera.main.targetTexture = temporary;

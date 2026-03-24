@@ -57,14 +57,14 @@ namespace IO
 			239, 80, 177, 205, 41, 78
 		};
 
-		[DllImport("QR_Image")]
-		public static extern int QRGetSize(int version);
+		// [DllImport("QR_Image")]
+		// public static extern int QRGetSize(int version);
 
-		[DllImport("QR_Image")]
-		public static extern int QREncode(byte[] dst, int errorCorrectLevel, int version, int srcSize, byte[] src);
+		// [DllImport("QR_Image")]
+		// public static extern int QREncode(byte[] dst, int errorCorrectLevel, int version, int srcSize, byte[] src);
 
-		[DllImport("QR_Image")]
-		public static extern int QREncodeString(byte[] dst, int errorCorrectLevel, int version, string src);
+		// [DllImport("QR_Image")]
+		// public static extern int QREncodeString(byte[] dst, int errorCorrectLevel, int version, string src);
 
 		public static int getSize(int version)
 		{
@@ -73,7 +73,8 @@ namespace IO
 
 		public static int encode(byte[] dst, int errorCorrectLevel, int version, int srcSize, byte[] src)
 		{
-			return QREncode(dst, errorCorrectLevel, version, srcSize, src);
+			return 0;
+			// return QREncode(dst, errorCorrectLevel, version, srcSize, src);
 		}
 
 		private static Color32[] encode(out int padded, int size, byte[] src, int cellSize, int margin)
@@ -113,7 +114,8 @@ namespace IO
 			size = 0;
 			int size2 = getSize(version);
 			byte[] array = new byte[size2 * size2];
-			int num = QREncode(array, errorCorrectLevel, version, src.Length, src);
+			int num = -1;
+			// int num = QREncode(array, errorCorrectLevel, version, src.Length, src);
 			if (num < 0)
 			{
 				return null;
@@ -126,7 +128,8 @@ namespace IO
 			size = 0;
 			int size2 = getSize(version);
 			byte[] array = new byte[size2 * size2];
-			int num = QREncodeString(array, errorCorrectLevel, version, src);
+			int num = -1;
+			// int num = QREncodeString(array, errorCorrectLevel, version, src);
 			if (num < 0)
 			{
 				return null;

@@ -97,7 +97,7 @@ namespace Process
 			SetupUi();
 			Singleton<OperationManager>.Instance.SetCoinBlockerMode(CoinBlocker.Mode.Initialize);
 			MechaManager.SetAllCuOff();
-			GameManager.StreamingAssetsPath = Application.streamingAssetsPath;
+			GameManager.StreamingAssetsPath = MAI2System.Path.streamingAssetsPath;
 			Singleton<DataManager>.Instance.Load();
 			SingletonStateMachine<AmManager, AmManager.EState>.Instance.AimeReader.EnableRead(false);
 			SingletonStateMachine<AmManager, AmManager.EState>.Instance.StartTouchPanel();

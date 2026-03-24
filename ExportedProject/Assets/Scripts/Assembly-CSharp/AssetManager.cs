@@ -71,7 +71,7 @@ public class AssetManager
 
 	public AssetManager(MonoBehaviour monoBehaviour)
 	{
-		string fullPath = Path.GetFullPath(Path.Combine(Application.streamingAssetsPath, "A000/AssetBundleImages/"));
+		string fullPath = Path.GetFullPath(Path.Combine(MAI2System.Path.streamingAssetsPath, "A000/AssetBundleImages/"));
 		assetBundleManager = new AssetBundleManager(fullPath, monoBehaviour);
 	}
 

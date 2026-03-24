@@ -178,6 +178,8 @@ namespace MAI2System
 
 		public bool FrameRateLock { get; private set; }
 
+		public int CameraSize { get; private set; }
+
 		public void initialize()
 		{
 			using (IniFile iniFile = new IniFile("mai2.ini"))
@@ -187,10 +189,10 @@ namespace MAI2System
 				FrameRateLock = iniFile.getValue("Debug", "FrameRateLock", false);
 				isTouchAreaZoom = iniFile.getValue("Debug", "TouchAreaZoom", false);
 				IsDumpNetPacket = iniFile.getValue("Network", "DumpNetPacket", false);
-				LogFileName = Application.dataPath + "/../DumpNetPacket/" + DateTime.Now.ToString("yyyy-MM-dd_HH-mm-ss") + ".log";
-				if (IsDumpNetPacket && !Directory.Exists(Application.dataPath + "/../DumpNetPacket/"))
+				LogFileName = Application.persistentDataPath + "/DumpNetPacket/" + DateTime.Now.ToString("yyyy-MM-dd_HH-mm-ss") + ".log";
+				if (IsDumpNetPacket && !Directory.Exists(Application.persistentDataPath + "/DumpNetPacket/"))
 				{
-					Directory.CreateDirectory(Application.dataPath + "/../DumpNetPacket/");
+					Directory.CreateDirectory(Application.persistentDataPath + "/DumpNetPacket/");
 				}
 				IsAllFrame = iniFile.getValue("Debug", "AllFrame", false);
 				IsAllIcon = iniFile.getValue("Debug", "AllIcon", false);
@@ -244,12 +246,13 @@ namespace MAI2System
 				DebugMajorVersion = iniFile.getValue("DebugVersion", "DebugMajorVersion", -1);
 				DebugMinorVersion = iniFile.getValue("DebugVersion", "DebugMinorVersion", -1);
 				DebugReleaseVersion = iniFile.getValue("DebugVersion", "DebugReleaseVersion", -1);
+				CameraSize = iniFile.getValue("Debug", "CameraSize", 520);
 			}
 		}
 
 		public void initializeAfterAMDaemonReady()
 		{
-			Singleton<DataManager>.Instance.SetDirs(Application.streamingAssetsPath, AppImage.OptionMountRootPath);
+			Singleton<DataManager>.Instance.SetDirs(MAI2System.Path.streamingAssetsPath, AppImage.OptionMountRootPath);
 			Singleton<DataManager>.Instance.SetupConfig();
 			int majorNo = ((DebugMajorVersion >= 0) ? DebugMajorVersion : SingletonStateMachine<AmManager, AmManager.EState>.Instance.VersionNo.majorNo);
 			int minorNo = ((DebugMinorVersion >= 0) ? DebugMinorVersion : SingletonStateMachine<AmManager, AmManager.EState>.Instance.VersionNo.minorNo);

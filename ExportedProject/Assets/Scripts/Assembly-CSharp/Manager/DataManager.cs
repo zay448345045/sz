@@ -520,8 +520,8 @@ namespace Manager
 
 		public void NoteCreateLoad(int musicID, int difficultyID)
 		{
-			GameManager.StreamingAssetsPath = Application.streamingAssetsPath;
-			GetDirs(Application.streamingAssetsPath, AppImage.OptionMountRootPath, ref _targetDirs);
+			GameManager.StreamingAssetsPath = MAI2System.Path.streamingAssetsPath;
+			GetDirs(MAI2System.Path.streamingAssetsPath, AppImage.OptionMountRootPath, ref _targetDirs);
 			ReadOnlyCollection<string> dirs = _targetDirs.AsReadOnly();
 			LoadMusicGenre(dirs, ref _musicGenres);
 			LoadMusicSingle(dirs, ref _musics, musicID);
@@ -532,8 +532,8 @@ namespace Manager
 
 		public void LoadMovieCheckData()
 		{
-			GameManager.StreamingAssetsPath = Application.streamingAssetsPath;
-			GetDirs(Application.streamingAssetsPath, AppImage.OptionMountRootPath, ref _targetDirs);
+			GameManager.StreamingAssetsPath = MAI2System.Path.streamingAssetsPath;
+			GetDirs(MAI2System.Path.streamingAssetsPath, AppImage.OptionMountRootPath, ref _targetDirs);
 			ReadOnlyCollection<string> dirs = _targetDirs.AsReadOnly();
 			LoadMusicGenre(dirs, ref _musicGenres);
 			LoadMusicSingle(dirs, ref _musics);

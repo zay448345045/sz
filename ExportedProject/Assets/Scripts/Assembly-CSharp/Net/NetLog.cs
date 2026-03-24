@@ -44,7 +44,7 @@ namespace Net
 		private void Start()
 		{
 			string text = DateTime.Now.ToString("yyyy-MM-dd_HHmmss");
-			string text2 = Application.dataPath + "/../NetLog/";
+			string text2 = Application.persistentDataPath + "/NetLog/";
 			if (!Directory.Exists(text2))
 			{
 				Directory.CreateDirectory(text2);

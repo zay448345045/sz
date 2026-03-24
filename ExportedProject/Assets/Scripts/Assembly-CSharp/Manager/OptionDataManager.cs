@@ -27,7 +27,7 @@ namespace Manager
 		{
 			if (!_initialized)
 			{
-				Singleton<DataManager>.Instance.GetDirs(Application.streamingAssetsPath, AppImage.OptionMountRootPath, ref _targetDirs);
+				Singleton<DataManager>.Instance.GetDirs(MAI2System.Path.streamingAssetsPath, AppImage.OptionMountRootPath, ref _targetDirs);
 				ReadOnlyCollection<string> dirs = _targetDirs.AsReadOnly();
 				CheckMovie(dirs, ref _movies);
 				CheckSound(dirs, ref _sounds);

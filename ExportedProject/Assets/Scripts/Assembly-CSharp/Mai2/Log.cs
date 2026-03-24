@@ -67,7 +67,7 @@ namespace MAI2
 			Texture2D texture2D = new Texture2D(Screen.width, Screen.height, TextureFormat.RGB24, false);
 			texture2D.ReadPixels(new Rect(0f, 0f, Screen.width, Screen.height), 0, 0);
 			texture2D.Apply();
-			string path = Application.dataPath + "/../" + finename;
+			string path = Application.persistentDataPath + "/" + finename;
 			byte[] bytes = texture2D.EncodeToPNG();
 			try
 			{

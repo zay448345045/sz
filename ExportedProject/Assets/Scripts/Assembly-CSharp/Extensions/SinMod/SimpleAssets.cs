@@ -41,7 +41,7 @@ namespace Extensions.SinMod
 		{
 			if (dirs.Count == 0)
 			{
-				Singleton<DataManager>.Instance.GetDirs(Application.streamingAssetsPath, AppImage.OptionMountRootPath, ref dirs);
+				Singleton<DataManager>.Instance.GetDirs(MAI2System.Path.streamingAssetsPath, AppImage.OptionMountRootPath, ref dirs);
 			}
 			try
 			{
@@ -93,7 +93,7 @@ namespace Extensions.SinMod
 		{
 			if (dirs.Count == 0)
 			{
-				Singleton<DataManager>.Instance.GetDirs(Application.streamingAssetsPath, AppImage.OptionMountRootPath, ref dirs);
+				Singleton<DataManager>.Instance.GetDirs(MAI2System.Path.streamingAssetsPath, AppImage.OptionMountRootPath, ref dirs);
 			}
 			Texture2D texture2D;
 			if ((texture2D = TryLoadAssetFromCached<Texture2D>(fileName)) != null)

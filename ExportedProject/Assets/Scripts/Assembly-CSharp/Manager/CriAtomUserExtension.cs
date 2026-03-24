@@ -59,26 +59,29 @@ namespace Manager
 
 		public static void SetAudioClientShareMode(AudioClientShareMode mode)
 		{
-			criAtom_SetAudioClientShareMode_WASAPI(mode);
+			return;
+			// criAtom_SetAudioClientShareMode_WASAPI(mode);
 		}
 
 		public static void SetAudioClientFormat(ref WaveFormatExtensible format)
 		{
-			criAtom_SetAudioClientFormat_WASAPI(ref format);
+			return;
+			// criAtom_SetAudioClientFormat_WASAPI(ref format);
 		}
 
 		public static void SetAudioBufferTime(ulong ref_time)
 		{
-			criAtom_SetAudioClientBufferDuration_WASAPI(ref_time);
+			return;
+			// criAtom_SetAudioClientBufferDuration_WASAPI(ref_time);
 		}
 
-		[DllImport("cri_ware_unity")]
-		private static extern void criAtom_SetAudioClientShareMode_WASAPI(AudioClientShareMode mode);
+		// [DllImport("cri_ware_unity")]
+		// private static extern void criAtom_SetAudioClientShareMode_WASAPI(AudioClientShareMode mode);
 
-		[DllImport("cri_ware_unity")]
-		private static extern void criAtom_SetAudioClientFormat_WASAPI([In] ref WaveFormatExtensible format);
+		// [DllImport("cri_ware_unity")]
+		// private static extern void criAtom_SetAudioClientFormat_WASAPI([In] ref WaveFormatExtensible format);
 
-		[DllImport("cri_ware_unity")]
-		private static extern void criAtom_SetAudioClientBufferDuration_WASAPI(ulong ref_time);
+		// [DllImport("cri_ware_unity")]
+		// private static extern void criAtom_SetAudioClientBufferDuration_WASAPI(ulong ref_time);
 	}
 }

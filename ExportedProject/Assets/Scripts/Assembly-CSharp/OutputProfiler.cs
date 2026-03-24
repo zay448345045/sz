@@ -18,17 +18,17 @@ public class OutputProfiler : MonoBehaviour
 
 	private string GetLogFilePath()
 	{
-		UnityEngine.Debug.Log(Application.dataPath);
+		UnityEngine.Debug.Log(Application.persistentDataPath);
 		return string.Format("output_{0}_{1}_{2}_{3}_{4}_{5}.log", DateTime.Now.Year, DateTime.Now.Month.ToString("00"), DateTime.Now.Day.ToString("00"), DateTime.Now.Hour.ToString("00"), DateTime.Now.Minute.ToString("00"), DateTime.Now.Second.ToString("00"));
 	}
 
 	private void MoveProfilerFile(string filePath)
 	{
-		if (!Directory.Exists(Application.dataPath + "/../ProfilerLog"))
+		if (!Directory.Exists(Application.persistentDataPath + "/ProfilerLog"))
 		{
-			Directory.CreateDirectory(Application.dataPath + "/../ProfilerLog");
+			Directory.CreateDirectory(Application.persistentDataPath + "/ProfilerLog");
 		}
-		File.Move(Application.dataPath + "/../" + filePath, Application.dataPath + "/../ProfilerLog/" + filePath);
+		File.Move(Application.persistentDataPath + "/" + filePath, Application.persistentDataPath + "/ProfilerLog/" + filePath);
 	}
 
 	private void Update()
