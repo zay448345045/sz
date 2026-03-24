@@ -40,7 +40,7 @@ public class CollectionPreviewDialog : MonoBehaviour
 
 	private const float WaitTime = 7f;
 
-	[SerializeField]
+	// [SerializeField]
 	public State state { get; private set; }
 
 	private void Awake()

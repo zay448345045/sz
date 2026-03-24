@@ -16,7 +16,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Rate_1Tex_Amp" {
 			ColorMask RGB
 			ZWrite Off
 			Cull Off
-			GpuProgramID 20126
+			// GpuProgramID 20126
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -96,7 +96,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Rate_1Tex_Amp" {
 			ColorMask RGB
 			ZWrite Off
 			Cull Off
-			GpuProgramID 85610
+			// GpuProgramID 85610
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -182,7 +182,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Rate_1Tex_Amp" {
 			Tags { "IGNOREPROJECTOR" = "true" "IsEmissive" = "true" "LIGHTMODE" = "SHADOWCASTER" "QUEUE" = "Transparent+0" "RenderType" = "Transparent" "SHADOWSUPPORT" = "true" }
 			ColorMask RGB
 			Cull Off
-			GpuProgramID 139373
+			// GpuProgramID 139373
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

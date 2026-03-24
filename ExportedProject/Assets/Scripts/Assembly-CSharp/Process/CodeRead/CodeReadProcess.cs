@@ -1,7 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using System.Runtime.CompilerServices;
+// using System.Runtime.CompilerServices;
 using DB;
 using MAI2.Util;
 using Mai2.Mai2Cue;
@@ -48,18 +48,18 @@ namespace Process.CodeRead
 
 		private class ReadResult
 		{
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			private readonly ReadCard _003CReadCard_003Ek__BackingField;
 
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			private readonly ResultStatus _003CStatus_003Ek__BackingField;
 
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			private readonly int _003CID_003Ek__BackingField;
 
 			public ReadCard ReadCard
 			{
-				[CompilerGenerated]
+				// [CompilerGenerated]
 				get
 				{
 					return _003CReadCard_003Ek__BackingField;
@@ -68,7 +68,7 @@ namespace Process.CodeRead
 
 			public ResultStatus Status
 			{
-				[CompilerGenerated]
+				// [CompilerGenerated]
 				get
 				{
 					return _003CStatus_003Ek__BackingField;
@@ -77,7 +77,7 @@ namespace Process.CodeRead
 
 			public int ID
 			{
-				[CompilerGenerated]
+				// [CompilerGenerated]
 				get
 				{
 					return _003CID_003Ek__BackingField;
@@ -107,13 +107,13 @@ namespace Process.CodeRead
 		{
 			public int CardID
 			{
-				[IsReadOnly]
+				// [IsReadOnly]
 				get;
 				private set; }
 
 			public int CharaID
 			{
-				[IsReadOnly]
+				// [IsReadOnly]
 				get;
 				private set; }
 

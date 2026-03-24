@@ -13,7 +13,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Add_1Tex_Flac" {
 			Blend One One, One One
 			ZWrite Off
 			Cull Off
-			GpuProgramID 4726
+			// GpuProgramID 4726
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

@@ -30,12 +30,12 @@ Shader "MAI2/UI/MultiImage" {
 			Stencil {
 				ReadMask 0
 				WriteMask 0
-				Comp [Disabled]
+				Comp Off
 				Pass Keep
 				Fail Keep
 				ZFail Keep
 			}
-			GpuProgramID 60631
+			// GpuProgramID 60631
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

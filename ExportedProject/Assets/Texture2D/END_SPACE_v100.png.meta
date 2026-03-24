@@ -1,32 +1,72 @@
 fileFormatVersion: 2
 guid: 7386d8beab576684b897c9a71ce9925c
-timeCreated: 1774339418
-licenseType: Free
 TextureImporter:
-  serializedVersion: 9
-  fileIDToRecycleName:
-    21300000: END_SPACE_v100_0
-    21300002: END_SPACE_v100_4
-    21300004: END_SPACE_v100_5
-    21300006: END_SPACE_v100_6
-    21300008: END_SPACE_v100_7
-    21300010: END_SPACE_v100_8
-    21300012: END_SPACE_v100_9
-    21300014: END_SPACE_v100_10
-    21300016: END_SPACE_v100_11
-    21300018: END_SPACE_v100_12
-    21300020: END_SPACE_v100_18
-    21300022: END_SPACE_v100_20
-    21300024: END_SPACE_v100_22
-    21300026: END_SPACE_v100_26
-    21300028: END_SPACE_v100_2
-    21300030: END_SPACE_v100_3
-    21300032: END_SPACE_v100_1
-    21300034: END_SPACE_v100_13
-    21300036: END_SPACE_v100_14
-    21300038: END_SPACE_v100_15
-    21300040: END_SPACE_v100_16
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: END_SPACE_v100_0
+  - first:
+      213: 21300002
+    second: END_SPACE_v100_4
+  - first:
+      213: 21300004
+    second: END_SPACE_v100_5
+  - first:
+      213: 21300006
+    second: END_SPACE_v100_6
+  - first:
+      213: 21300008
+    second: END_SPACE_v100_7
+  - first:
+      213: 21300010
+    second: END_SPACE_v100_8
+  - first:
+      213: 21300012
+    second: END_SPACE_v100_9
+  - first:
+      213: 21300014
+    second: END_SPACE_v100_10
+  - first:
+      213: 21300016
+    second: END_SPACE_v100_11
+  - first:
+      213: 21300018
+    second: END_SPACE_v100_12
+  - first:
+      213: 21300020
+    second: END_SPACE_v100_18
+  - first:
+      213: 21300022
+    second: END_SPACE_v100_20
+  - first:
+      213: 21300024
+    second: END_SPACE_v100_22
+  - first:
+      213: 21300026
+    second: END_SPACE_v100_26
+  - first:
+      213: 21300028
+    second: END_SPACE_v100_2
+  - first:
+      213: 21300030
+    second: END_SPACE_v100_3
+  - first:
+      213: 21300032
+    second: END_SPACE_v100_1
+  - first:
+      213: 21300034
+    second: END_SPACE_v100_13
+  - first:
+      213: 21300036
+    second: END_SPACE_v100_14
+  - first:
+      213: 21300038
+    second: END_SPACE_v100_15
+  - first:
+      213: 21300040
+    second: END_SPACE_v100_16
   externalObjects: {}
+  serializedVersion: 13
   mipmaps:
     mipMapMode: 0
     enableMipMap: 1
@@ -43,9 +83,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -77,11 +120,17 @@ TextureImporter:
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
   maxTextureSizeSet: 0
   compressionQualitySet: 0
   textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
   platformSettings:
-  - serializedVersion: 2
+  - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -91,7 +140,35 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -106,6 +183,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -100, y: -100}
         - {x: -100, y: 100}
@@ -120,6 +198,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 57f892ad5c3f47ffa31529d156db641e
+      internalID: 21300000
       vertices:
       - {x: 0, y: 200}
       - {x: 200, y: 200}
@@ -139,6 +218,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -25.5, y: -26.499998}
         - {x: -25.5, y: 26.499998}
@@ -167,11 +247,12 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 499a54b5d04c4cf8b9cce6e033210d24
+      internalID: 21300002
       vertices:
       - {x: 0, y: 53}
       - {x: 51, y: 53}
-      - {x: 0, y: 1.9073486E-06}
-      - {x: 51, y: 1.9073486E-06}
+      - {x: 0, y: 0.0000019073486}
+      - {x: 51, y: 0.0000019073486}
       indices: 000000000100000002000000020000000100000003000000
       edges: []
       weights: []
@@ -186,6 +267,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -25.5, y: -26.499998}
         - {x: -25.5, y: 26.499998}
@@ -210,11 +292,12 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 6d71c5dc72d44e9ab181f4b0bb9b0e52
+      internalID: 21300004
       vertices:
       - {x: 0, y: 53}
       - {x: 51, y: 53}
-      - {x: 0, y: 1.9073486E-06}
-      - {x: 51, y: 1.9073486E-06}
+      - {x: 0, y: 0.0000019073486}
+      - {x: 51, y: 0.0000019073486}
       indices: 000000000100000002000000020000000100000003000000
       edges: []
       weights: []
@@ -229,6 +312,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -29.499998, y: -28}
         - {x: -29.499998, y: 28}
@@ -250,10 +334,11 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: e73209585c11436e9a17ece4816341c9
+      internalID: 21300006
       vertices:
-      - {x: 1.9073486E-06, y: 56}
+      - {x: 0.0000019073486, y: 56}
       - {x: 59, y: 56}
-      - {x: 1.9073486E-06, y: 0}
+      - {x: 0.0000019073486, y: 0}
       - {x: 59, y: 0}
       indices: 000000000100000002000000020000000100000003000000
       edges: []
@@ -269,6 +354,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -29, y: -29}
         - {x: -29, y: 29}
@@ -298,6 +384,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: e96fe05be49c4162b1a418fe703e5af5
+      internalID: 21300008
       vertices:
       - {x: 0, y: 58}
       - {x: 58, y: 58}
@@ -317,6 +404,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -28, y: -28}
         - {x: -28, y: 28}
@@ -342,6 +430,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 1a04404770f841738d194d380b6db07f
+      internalID: 21300010
       vertices:
       - {x: 0, y: 56}
       - {x: 56, y: 56}
@@ -361,6 +450,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -20, y: -21.5}
         - {x: -20, y: 21.5}
@@ -376,6 +466,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: cddf9e0af76d47b88acdad3068af3b94
+      internalID: 21300012
       vertices:
       - {x: 0, y: 43}
       - {x: 40, y: 43}
@@ -395,6 +486,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -15.5, y: -21.5}
         - {x: -15.5, y: 21.5}
@@ -415,6 +507,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 38da41dc90d14f12a53f966839febddc
+      internalID: 21300014
       vertices:
       - {x: 0, y: 43}
       - {x: 31, y: 43}
@@ -434,6 +527,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -25.5, y: -16}
         - {x: -25.5, y: 16}
@@ -448,6 +542,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 1b3150b0e6724355987ddd0497ddc0ef
+      internalID: 21300016
       vertices:
       - {x: 0, y: 32}
       - {x: 51, y: 32}
@@ -467,6 +562,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -103, y: -24}
         - {x: -103, y: 24}
@@ -555,6 +651,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 0263df3e60fa4d7286b79a264baee3f1
+      internalID: 21300018
       vertices:
       - {x: 0, y: 48}
       - {x: 206, y: 48}
@@ -574,6 +671,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -25.5, y: -26.499998}
         - {x: -25.5, y: 26.499998}
@@ -603,11 +701,12 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 5c5bb5bbb7b747f39462e2da98c63bab
+      internalID: 21300020
       vertices:
       - {x: 0, y: 53}
       - {x: 51, y: 53}
-      - {x: 0, y: 1.9073486E-06}
-      - {x: 51, y: 1.9073486E-06}
+      - {x: 0, y: 0.0000019073486}
+      - {x: 51, y: 0.0000019073486}
       indices: 000000000100000002000000020000000100000003000000
       edges: []
       weights: []
@@ -622,6 +721,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -29.499998, y: -28}
         - {x: -29.499998, y: 28}
@@ -644,10 +744,11 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 9767f8867965437b8d458a5e3e8e122b
+      internalID: 21300022
       vertices:
-      - {x: 1.9073486E-06, y: 56}
+      - {x: 0.0000019073486, y: 56}
       - {x: 59, y: 56}
-      - {x: 1.9073486E-06, y: 0}
+      - {x: 0.0000019073486, y: 0}
       - {x: 59, y: 0}
       indices: 000000000100000002000000020000000100000003000000
       edges: []
@@ -663,6 +764,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -27.000002, y: -16}
         - {x: -27.000002, y: 16}
@@ -677,10 +779,11 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 642a2f44e36a413e89fba0fc9463d4e0
+      internalID: 21300024
       vertices:
-      - {x: -1.9073486E-06, y: 32}
+      - {x: -0.0000019073486, y: 32}
       - {x: 54, y: 32}
-      - {x: -1.9073486E-06, y: 0}
+      - {x: -0.0000019073486, y: 0}
       - {x: 54, y: 0}
       indices: 000000000100000002000000020000000100000003000000
       edges: []
@@ -696,6 +799,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -26, y: -16}
         - {x: -26, y: 16}
@@ -710,6 +814,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: c55ffbe95b4744cf8eb564dc036ee61a
+      internalID: 21300026
       vertices:
       - {x: 0, y: 32}
       - {x: 52, y: 32}
@@ -729,6 +834,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -26, y: -25}
         - {x: -26, y: 25}
@@ -744,6 +850,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 76179fd5de204055a75d7d435f2a4b4c
+      internalID: 21300028
       vertices:
       - {x: 0, y: 50}
       - {x: 52, y: 50}
@@ -763,6 +870,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -37.5, y: -25}
         - {x: -37.5, y: 25}
@@ -778,6 +886,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: a72726c9b20b43c49dc7d4c6676809b5
+      internalID: 21300030
       vertices:
       - {x: 0, y: 50}
       - {x: 75, y: 50}
@@ -797,6 +906,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -23, y: -23}
         - {x: -23, y: 23}
@@ -815,6 +925,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 74e9cdab9a3a4c87a64dbe66498b381f
+      internalID: 21300032
       vertices:
       - {x: 0, y: 46}
       - {x: 46, y: 46}
@@ -834,6 +945,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -23, y: -23}
         - {x: -23, y: 23}
@@ -852,6 +964,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: e875c68f783b4d308077b67aa59705bd
+      internalID: 21300034
       vertices:
       - {x: 0, y: 46}
       - {x: 46, y: 46}
@@ -871,6 +984,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -23, y: -23}
         - {x: -23, y: 23}
@@ -889,6 +1003,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: e69c7dcbe3964324aef594fdffe6cf78
+      internalID: 21300036
       vertices:
       - {x: 0, y: 46}
       - {x: 46, y: 46}
@@ -908,6 +1023,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -23, y: -23}
         - {x: -23, y: 23}
@@ -926,6 +1042,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 4c9e70be44b0425c9678413d2ba36d8f
+      internalID: 21300038
       vertices:
       - {x: 0, y: 46}
       - {x: 46, y: 46}
@@ -945,6 +1062,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -25.5, y: -26.499998}
         - {x: -25.5, y: 26.499998}
@@ -980,43 +1098,52 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 3e325686d3aa435981f5a8a4eedefe79
+      internalID: 21300040
       vertices:
       - {x: 0, y: 53}
       - {x: 51, y: 53}
-      - {x: 0, y: 1.9073486E-06}
-      - {x: 51, y: 1.9073486E-06}
+      - {x: 0, y: 0.0000019073486}
+      - {x: 51, y: 0.0000019073486}
       indices: 000000000100000002000000020000000100000003000000
       edges: []
       weights: []
     outline: []
+    customData: 
     physicsShape: []
     bones: []
-    spriteID:
+    spriteID: 
+    internalID: 0
     vertices: []
-    indices:
+    indices: 
     edges: []
     weights: []
-  spritePackingTag:
-  output:
-    textureImportInstructions:
-      compressedFormat: 0
-      uncompressedFormat: 0
-      desiredFormat: 0
-      usageMode: 0
-      colorSpace: 0
-      androidETC2FallbackFormat: 0
-      width: 0
-      height: 0
-      compressionQuality: 0
-      androidETC2FallbackDownscale: 0
-    sourceTextureInformation:
-      width: 0
-      height: 0
-      doesTextureContainAlpha: 0
-      sourceWasHDR: 0
-    importInspectorWarnings:
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      END_SPACE_v100_0: 21300000
+      END_SPACE_v100_1: 21300032
+      END_SPACE_v100_10: 21300014
+      END_SPACE_v100_11: 21300016
+      END_SPACE_v100_12: 21300018
+      END_SPACE_v100_13: 21300034
+      END_SPACE_v100_14: 21300036
+      END_SPACE_v100_15: 21300038
+      END_SPACE_v100_16: 21300040
+      END_SPACE_v100_18: 21300020
+      END_SPACE_v100_2: 21300028
+      END_SPACE_v100_20: 21300022
+      END_SPACE_v100_22: 21300024
+      END_SPACE_v100_26: 21300026
+      END_SPACE_v100_3: 21300030
+      END_SPACE_v100_4: 21300002
+      END_SPACE_v100_5: 21300004
+      END_SPACE_v100_6: 21300006
+      END_SPACE_v100_7: 21300008
+      END_SPACE_v100_8: 21300010
+      END_SPACE_v100_9: 21300012
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
-  userData:
-  assetBundleName:
-  assetBundleVariant:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

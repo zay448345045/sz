@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Globalization;
-using System.Runtime.CompilerServices;
+// using System.Runtime.CompilerServices;
 using AMDaemon;
 using AMDaemon.Allnet;
 using IO;
@@ -56,7 +56,7 @@ namespace Manager
 
 		public bool IsAliveAimeReader = true;
 
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		private readonly ShopInfomation _003CShopData_003Ek__BackingField;
 
 		public bool AutomaticDownload
@@ -119,7 +119,7 @@ namespace Manager
 
 		public ShopInfomation ShopData
 		{
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			get
 			{
 				return _003CShopData_003Ek__BackingField;

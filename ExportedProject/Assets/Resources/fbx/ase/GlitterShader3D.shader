@@ -9,7 +9,7 @@ Shader "GlitterShader3D" {
 		Pass {
 			Name "ForwardBase"
 			Tags { "DisableBatching" = "False" "LIGHTMODE" = "FORWARDBASE" "QUEUE" = "Geometry" "RenderType" = "Opaque" "SHADOWSUPPORT" = "true" }
-			GpuProgramID 51909
+			// GpuProgramID 51909
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -252,7 +252,7 @@ Shader "GlitterShader3D" {
 			Tags { "DisableBatching" = "False" "LIGHTMODE" = "FORWARDADD" "QUEUE" = "Geometry" "RenderType" = "Opaque" "SHADOWSUPPORT" = "true" }
 			Blend One One, One One
 			ZWrite Off
-			GpuProgramID 102799
+			// GpuProgramID 102799
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -415,7 +415,7 @@ Shader "GlitterShader3D" {
 		Pass {
 			Name "Deferred"
 			Tags { "DisableBatching" = "False" "LIGHTMODE" = "DEFERRED" "QUEUE" = "Geometry" "RenderType" = "Opaque" }
-			GpuProgramID 147965
+			// GpuProgramID 147965
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -540,7 +540,7 @@ Shader "GlitterShader3D" {
 		Pass {
 			Name "ShadowCaster"
 			Tags { "DisableBatching" = "False" "LIGHTMODE" = "SHADOWCASTER" "QUEUE" = "Geometry" "RenderType" = "Opaque" "SHADOWSUPPORT" = "true" }
-			GpuProgramID 267546
+			// GpuProgramID 267546
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -615,7 +615,7 @@ Shader "GlitterShader3D" {
 		Pass {
 			Name "ScenePickingPass"
 			Tags { "DisableBatching" = "False" "LIGHTMODE" = "ScenePickingPass" "QUEUE" = "Geometry" "RenderType" = "Opaque" "SHADOWSUPPORT" = "true" }
-			GpuProgramID 434336
+			// GpuProgramID 434336
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

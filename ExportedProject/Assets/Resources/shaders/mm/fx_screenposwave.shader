@@ -20,7 +20,7 @@ Shader "RD3FX/FX/mm/FX_ScreenPosWave" {
 			ZTest Always
 			ZWrite Off
 			Cull Off
-			GpuProgramID 54209
+			// GpuProgramID 54209
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -140,7 +140,7 @@ Shader "RD3FX/FX/mm/FX_ScreenPosWave" {
 			ZTest Always
 			ZWrite Off
 			Cull Off
-			GpuProgramID 125961
+			// GpuProgramID 125961
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -266,7 +266,7 @@ Shader "RD3FX/FX/mm/FX_ScreenPosWave" {
 			ColorMask RGB
 			ZTest Always
 			Cull Off
-			GpuProgramID 132700
+			// GpuProgramID 132700
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

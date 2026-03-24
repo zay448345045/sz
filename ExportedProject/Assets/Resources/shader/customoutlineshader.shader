@@ -20,12 +20,12 @@ Shader "Custom/SpriteOutline" {
 			Stencil {
 				ReadMask 0
 				WriteMask 0
-				Comp [Disabled]
+				Comp Off
 				Pass Keep
 				Fail Keep
 				ZFail Keep
 			}
-			GpuProgramID 38699
+			// GpuProgramID 38699
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -99,12 +99,12 @@ Shader "Custom/SpriteOutline" {
 			Stencil {
 				ReadMask 0
 				WriteMask 0
-				Comp [Disabled]
+				Comp Off
 				Pass Keep
 				Fail Keep
 				ZFail Keep
 			}
-			GpuProgramID 85688
+			// GpuProgramID 85688
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

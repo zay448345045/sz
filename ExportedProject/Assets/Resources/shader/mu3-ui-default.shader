@@ -26,12 +26,12 @@ Shader "MU3/UI/Default" {
 			Stencil {
 				ReadMask 0
 				WriteMask 0
-				Comp [Disabled]
+				Comp Off
 				Pass Keep
 				Fail Keep
 				ZFail Keep
 			}
-			GpuProgramID 64506
+			// GpuProgramID 64506
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

@@ -31,7 +31,7 @@ Shader "RD3FX/FX/mm/FX_HalftoneTransition" {
 			ColorMask RGB
 			ZWrite Off
 			Cull Off
-			GpuProgramID 54748
+			// GpuProgramID 54748
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -219,7 +219,7 @@ Shader "RD3FX/FX/mm/FX_HalftoneTransition" {
 			ColorMask RGB
 			ZWrite Off
 			Cull Off
-			GpuProgramID 81837
+			// GpuProgramID 81837
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

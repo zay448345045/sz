@@ -3,7 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
-using System.Runtime.CompilerServices;
+// using System.Runtime.CompilerServices;
 using System.Text;
 using UnityEngine;
 
@@ -15,25 +15,25 @@ namespace RD1.SSS
 		{
 			public bool IsValid
 			{
-				[IsReadOnly]
+				// [IsReadOnly]
 				get;
 				set; }
 
 			public Action<TClass> Enter
 			{
-				[IsReadOnly]
+				// [IsReadOnly]
 				get;
 				set; }
 
 			public Action<TClass> Execute
 			{
-				[IsReadOnly]
+				// [IsReadOnly]
 				get;
 				set; }
 
 			public Action<TClass> Leave
 			{
-				[IsReadOnly]
+				// [IsReadOnly]
 				get;
 				set; }
 		}

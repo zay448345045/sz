@@ -15,7 +15,7 @@ Shader "RD3FX/FX/2D/FX_LensTex_Orb" {
 			Blend One One, One One
 			ZWrite Off
 			Cull Off
-			GpuProgramID 24075
+			// GpuProgramID 24075
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -99,7 +99,7 @@ Shader "RD3FX/FX/2D/FX_LensTex_Orb" {
 			Tags { "CanUseSpriteAtlas" = "true" "IGNOREPROJECTOR" = "true" "LIGHTMODE" = "SHADOWCASTER" "PreviewType" = "Plane" "QUEUE" = "Transparent" "RenderType" = "Transparent" "SHADOWSUPPORT" = "true" }
 			Cull Off
 			Offset 1, 1
-			GpuProgramID 72317
+			// GpuProgramID 72317
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

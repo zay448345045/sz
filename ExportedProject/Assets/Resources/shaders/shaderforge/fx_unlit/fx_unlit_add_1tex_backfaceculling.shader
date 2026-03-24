@@ -12,7 +12,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Add_1Tex_BackFaceCulling" {
 			Tags { "IGNOREPROJECTOR" = "true" "LIGHTMODE" = "FORWARDBASE" "QUEUE" = "Transparent" "RenderType" = "Transparent" "SHADOWSUPPORT" = "true" }
 			Blend One One, One One
 			ZWrite Off
-			GpuProgramID 12415
+			// GpuProgramID 12415
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

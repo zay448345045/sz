@@ -1,23 +1,23 @@
-using System.Runtime.CompilerServices;
+// using System.Runtime.CompilerServices;
 using UnityEngine;
 
 public class TabDataBase
 {
-	[CompilerGenerated]
+	// [CompilerGenerated]
 	private readonly Color _003CBaseColor_003Ek__BackingField;
 
-	[CompilerGenerated]
+	// [CompilerGenerated]
 	private readonly Sprite _003CTitleSprite_003Ek__BackingField;
 
-	[CompilerGenerated]
+	// [CompilerGenerated]
 	private readonly string _003CTitle_003Ek__BackingField;
 
-	[CompilerGenerated]
+	// [CompilerGenerated]
 	private readonly string _003CSubTitle_003Ek__BackingField;
 
 	public Color BaseColor
 	{
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		get
 		{
 			return _003CBaseColor_003Ek__BackingField;
@@ -26,7 +26,7 @@ public class TabDataBase
 
 	public Sprite TitleSprite
 	{
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		get
 		{
 			return _003CTitleSprite_003Ek__BackingField;
@@ -35,7 +35,7 @@ public class TabDataBase
 
 	public string Title
 	{
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		get
 		{
 			return _003CTitle_003Ek__BackingField;
@@ -44,7 +44,7 @@ public class TabDataBase
 
 	public string SubTitle
 	{
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		get
 		{
 			return _003CSubTitle_003Ek__BackingField;

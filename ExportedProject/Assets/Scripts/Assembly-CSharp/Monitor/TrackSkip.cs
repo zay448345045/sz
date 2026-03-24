@@ -1,4 +1,4 @@
-using System.Runtime.CompilerServices;
+// using System.Runtime.CompilerServices;
 using DB;
 using MAI2.Util;
 using Mai2.Mai2Cue;
@@ -29,12 +29,12 @@ namespace Monitor
 
 		private string _animNameLoop = "In_Loop";
 
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		private static readonly float _003CAnimationSpeed_003Ek__BackingField = 1f;
 
 		public static float AnimationSpeed
 		{
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			get
 			{
 				return _003CAnimationSpeed_003Ek__BackingField;

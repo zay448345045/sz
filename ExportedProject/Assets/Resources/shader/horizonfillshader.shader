@@ -13,7 +13,7 @@ Shader "Custom/HorizonFillShader" {
 			Blend One OneMinusSrcAlpha, One OneMinusSrcAlpha
 			ZWrite Off
 			Cull Off
-			GpuProgramID 53714
+			// GpuProgramID 53714
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

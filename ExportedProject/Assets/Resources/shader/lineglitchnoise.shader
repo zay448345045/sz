@@ -11,7 +11,7 @@ Shader "Custom/LineGlitchNoise" {
 		Pass {
 			LOD 200
 			Tags { "RenderType" = "Opaque" }
-			GpuProgramID 35677
+			// GpuProgramID 35677
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

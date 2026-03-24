@@ -11,7 +11,7 @@ Shader "CriMana/SofdecPrimeRgb" {
 		Pass {
 			Tags { "PreviewType" = "Plane" "QUEUE" = "Transparent" }
 			Blend Zero Zero, Zero Zero
-			GpuProgramID 30978
+			// GpuProgramID 30978
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

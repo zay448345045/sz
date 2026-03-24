@@ -15,7 +15,7 @@ Shader "RD3FX/FX/Blink/FX_ParticleAdd_BlinkHue" {
 			Tags { "IGNOREPROJECTOR" = "true" "LIGHTMODE" = "FORWARDBASE" "QUEUE" = "Transparent" "RenderType" = "Transparent" "SHADOWSUPPORT" = "true" }
 			Blend One One, One One
 			ZWrite Off
-			GpuProgramID 56354
+			// GpuProgramID 56354
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

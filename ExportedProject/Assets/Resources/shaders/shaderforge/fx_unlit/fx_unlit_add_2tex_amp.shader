@@ -16,7 +16,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Add_2Tex_Amp" {
 			Blend One One, One One
 			ZWrite Off
 			Cull Off
-			GpuProgramID 15900
+			// GpuProgramID 15900
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -107,7 +107,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Add_2Tex_Amp" {
 			Blend One One, One One
 			ZWrite Off
 			Cull Off
-			GpuProgramID 76354
+			// GpuProgramID 76354
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -177,7 +177,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Add_2Tex_Amp" {
 			Tags { "IsEmissive" = "true" "LIGHTMODE" = "SHADOWCASTER" "QUEUE" = "Transparent+0" "RenderType" = "Custom" "SHADOWSUPPORT" = "true" }
 			Blend One One, One One
 			Cull Off
-			GpuProgramID 173802
+			// GpuProgramID 173802
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

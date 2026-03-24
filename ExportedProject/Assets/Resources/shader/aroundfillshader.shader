@@ -13,7 +13,7 @@ Shader "Custom/AroundFillShade" {
 			Blend One OneMinusSrcAlpha, One OneMinusSrcAlpha
 			ZWrite Off
 			Cull Off
-			GpuProgramID 34431
+			// GpuProgramID 34431
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

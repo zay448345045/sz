@@ -1,5 +1,5 @@
 using System;
-using System.Runtime.CompilerServices;
+// using System.Runtime.CompilerServices;
 using DB;
 using MAI2.Util;
 using Manager.MaiStudio;
@@ -10,43 +10,43 @@ namespace Manager.UserDatas
 	{
 		public int MusicId
 		{
-			[IsReadOnly]
+			// [IsReadOnly]
 			get;
 			private set; }
 
 		public int Level
 		{
-			[IsReadOnly]
+			// [IsReadOnly]
 			get;
 			private set; }
 
 		public uint Achievement
 		{
-			[IsReadOnly]
+			// [IsReadOnly]
 			get;
 			private set; }
 
 		public uint RomVersion
 		{
-			[IsReadOnly]
+			// [IsReadOnly]
 			get;
 			private set; }
 
 		public int ScoreRate
 		{
-			[IsReadOnly]
+			// [IsReadOnly]
 			get;
 			private set; }
 
 		public uint SingleRate
 		{
-			[IsReadOnly]
+			// [IsReadOnly]
 			get;
 			private set; }
 
 		public bool OldFlag
 		{
-			[IsReadOnly]
+			// [IsReadOnly]
 			get;
 			private set; }
 

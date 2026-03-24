@@ -15,7 +15,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Screen_1Tex_Amp" {
 			Blend One OneMinusSrcColor, One OneMinusSrcColor
 			ZWrite Off
 			Cull Off
-			GpuProgramID 24145
+			// GpuProgramID 24145
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -98,7 +98,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Screen_1Tex_Amp" {
 			Blend One One, One One
 			ZWrite Off
 			Cull Off
-			GpuProgramID 81002
+			// GpuProgramID 81002
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -168,7 +168,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Screen_1Tex_Amp" {
 			Tags { "IsEmissive" = "true" "LIGHTMODE" = "SHADOWCASTER" "QUEUE" = "Transparent+0" "RenderType" = "Custom" "SHADOWSUPPORT" = "true" }
 			Blend One OneMinusSrcColor, One OneMinusSrcColor
 			Cull Off
-			GpuProgramID 150332
+			// GpuProgramID 150332
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

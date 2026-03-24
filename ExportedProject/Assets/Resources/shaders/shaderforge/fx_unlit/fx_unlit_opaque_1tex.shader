@@ -13,7 +13,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Opaque_1Tex" {
 			Name "FORWARD"
 			Tags { "LIGHTMODE" = "FORWARDBASE" "RenderType" = "Opaque" "SHADOWSUPPORT" = "true" }
 			Cull Off
-			GpuProgramID 34847
+			// GpuProgramID 34847
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

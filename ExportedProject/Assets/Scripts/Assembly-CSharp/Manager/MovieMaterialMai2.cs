@@ -1,3 +1,5 @@
+using CriWare;
+
 namespace Manager
 {
 	public class MovieMaterialMai2 : CriManaMovieMaterial

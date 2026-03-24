@@ -14,9 +14,9 @@ Shader "Custom/Sprites/BoxOutline" {
 			ZWrite Off
 			Cull Off
 			Fog {
-				Mode 0
+				// Mode 0
 			}
-			GpuProgramID 41760
+			// GpuProgramID 41760
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

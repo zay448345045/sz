@@ -13,7 +13,7 @@ Shader "RD3FX/FX/Blink/FX_ParticleAdd_BlinkValue" {
 			Blend One One, One One
 			ZWrite Off
 			Cull Off
-			GpuProgramID 17352
+			// GpuProgramID 17352
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

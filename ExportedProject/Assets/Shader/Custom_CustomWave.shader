@@ -34,12 +34,12 @@ Shader "Custom/CustomWave" {
 			Stencil {
 				ReadMask 0
 				WriteMask 0
-				Comp [Disabled]
+				Comp Off
 				Pass Keep
 				Fail Keep
 				ZFail Keep
 			}
-			GpuProgramID 43140
+			// GpuProgramID 43140
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

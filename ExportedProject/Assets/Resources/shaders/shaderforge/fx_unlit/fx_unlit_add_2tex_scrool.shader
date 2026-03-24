@@ -16,7 +16,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Add_2Tex_Scrool" {
 			Blend One One, One One
 			ZWrite Off
 			Cull Off
-			GpuProgramID 53709
+			// GpuProgramID 53709
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

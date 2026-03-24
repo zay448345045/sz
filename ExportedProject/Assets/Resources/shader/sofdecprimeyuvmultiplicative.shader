@@ -11,7 +11,7 @@ Shader "CriMana/SofdecPrimeYuvMultiplicative" {
 		Pass {
 			Tags { "PreviewType" = "Plane" "QUEUE" = "Transparent" }
 			Blend DstColor Zero, DstColor Zero
-			GpuProgramID 3631
+			// GpuProgramID 3631
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

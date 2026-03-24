@@ -9,7 +9,7 @@ Shader "Title_ADV165_Stars" {
 		Pass {
 			Name "FORWARD"
 			Tags { "IsEmissive" = "true" "LIGHTMODE" = "FORWARDBASE" "QUEUE" = "Geometry+0" "RenderType" = "Opaque" "SHADOWSUPPORT" = "true" }
-			GpuProgramID 31608
+			// GpuProgramID 31608
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -108,7 +108,7 @@ Shader "Title_ADV165_Stars" {
 			Tags { "IsEmissive" = "true" "LIGHTMODE" = "FORWARDADD" "QUEUE" = "Geometry+0" "RenderType" = "Opaque" "SHADOWSUPPORT" = "true" }
 			Blend One One, One One
 			ZWrite Off
-			GpuProgramID 77020
+			// GpuProgramID 77020
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -184,7 +184,7 @@ Shader "Title_ADV165_Stars" {
 		Pass {
 			Name "ShadowCaster"
 			Tags { "IsEmissive" = "true" "LIGHTMODE" = "SHADOWCASTER" "QUEUE" = "Geometry+0" "RenderType" = "Opaque" "SHADOWSUPPORT" = "true" }
-			GpuProgramID 176394
+			// GpuProgramID 176394
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

@@ -9,7 +9,7 @@ Shader "CriMana/SofdecPrimeRgba" {
 		Pass {
 			Tags { "PreviewType" = "Plane" "QUEUE" = "Transparent" }
 			Blend SrcAlpha OneMinusSrcAlpha, SrcAlpha OneMinusSrcAlpha
-			GpuProgramID 9374
+			// GpuProgramID 9374
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

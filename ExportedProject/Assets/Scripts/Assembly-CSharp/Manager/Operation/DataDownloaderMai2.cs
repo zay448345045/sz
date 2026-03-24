@@ -1,5 +1,5 @@
 using System.Collections.Generic;
-using System.Runtime.CompilerServices;
+// using System.Runtime.CompilerServices;
 using MAI2.Util;
 using Net.Packet;
 using Net.Packet.Mai2;
@@ -28,12 +28,12 @@ namespace Manager.Operation
 
 		private readonly Queue<PacketType> _queue = new Queue<PacketType>();
 
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		private readonly OperationData _003COperationData_003Ek__BackingField = new OperationData();
 
 		public OperationData OperationData
 		{
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			get
 			{
 				return _003COperationData_003Ek__BackingField;

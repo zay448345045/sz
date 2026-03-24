@@ -1,3 +1,5 @@
+// Upgrade NOTE: replaced 'glstate_matrix_projection' with 'UNITY_MATRIX_P'
+
 Shader "GlitterShader" {
 	Properties {
 		[PerRendererData] _MainTex ("Sprite Texture", 2D) = "white" {}
@@ -32,12 +34,12 @@ Shader "GlitterShader" {
 			Stencil {
 				ReadMask 0
 				WriteMask 0
-				Comp [Disabled]
+				Comp Off
 				Pass Keep
 				Fail Keep
 				ZFail Keep
 			}
-			GpuProgramID 51869
+			// GpuProgramID 51869
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -98,8 +100,8 @@ Shader "GlitterShader" {
                 tmp0 = min(tmp0, float4(20000000000.0, 20000000000.0, 20000000000.0, 20000000000.0));
                 tmp0.xy = v.vertex.xy * float2(2.0, 2.0) + -tmp0.xy;
                 o.texcoord2.xy = tmp0.xy - tmp0.zw;
-                tmp0.xy = _ScreenParams.yy * glstate_matrix_projection._m01_m11;
-                tmp0.xy = glstate_matrix_projection._m00_m10 * _ScreenParams.xx + tmp0.xy;
+                tmp0.xy = _ScreenParams.yy * UNITY_MATRIX_P._m01_m11;
+                tmp0.xy = UNITY_MATRIX_P._m00_m10 * _ScreenParams.xx + tmp0.xy;
                 tmp0.xy = tmp1.ww / abs(tmp0.xy);
                 tmp0.xy = float2(_UIMaskSoftnessX.x, _UIMaskSoftnessY.x) * float2(0.25, 0.25) + abs(tmp0.xy);
                 o.texcoord2.zw = float2(0.25, 0.25) / tmp0.xy;

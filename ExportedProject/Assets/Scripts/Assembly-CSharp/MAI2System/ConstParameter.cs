@@ -1,4 +1,4 @@
-using System.Runtime.CompilerServices;
+// using System.Runtime.CompilerServices;
 using DB;
 using Mai2.Voice_000001;
 using Manager;
@@ -196,33 +196,33 @@ namespace MAI2System
 
 		public static readonly string SymboleChar_Space = CharlistSymboleID.SymboleChar_Space.GetName();
 
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		private static readonly string _003CKaleidxScopeMovieFileName01_003Ek__BackingField = "KALEID_BG_240412";
 
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		private static readonly string _003CKaleidxScopeMovieFileName02_003Ek__BackingField = "KALEID_BG_BK";
 
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		private static readonly string _003CKaleidxScopeMovieFileName03_003Ek__BackingField = "KALEID_WT_BK";
 
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		private static readonly string _003CKaleidxScopeMovieFileName04_003Ek__BackingField = "KALEID_BK_WT";
 
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		private static readonly string _003CKaleidxScopeMovieLastBossReMAS_003Ek__BackingField = "KALEID_MV_REMAS";
 
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		private static readonly string _003CKaleidxScopeMovieLastBoss_003Ek__BackingField = "KALEID_MV_MAS";
 
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		private static readonly string _003CKaleidxScopeSoundLastBossReMAS_003Ek__BackingField = "KALEID_MV_REMAS";
 
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		private static readonly string _003CKaleidxScopeSoundLastBoss_003Ek__BackingField = "KALEID_MV_MAS";
 
 		public static string KaleidxScopeMovieFileName01
 		{
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			get
 			{
 				return _003CKaleidxScopeMovieFileName01_003Ek__BackingField;
@@ -231,7 +231,7 @@ namespace MAI2System
 
 		public static string KaleidxScopeMovieFileName02
 		{
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			get
 			{
 				return _003CKaleidxScopeMovieFileName02_003Ek__BackingField;
@@ -240,7 +240,7 @@ namespace MAI2System
 
 		public static string KaleidxScopeMovieFileName03
 		{
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			get
 			{
 				return _003CKaleidxScopeMovieFileName03_003Ek__BackingField;
@@ -249,7 +249,7 @@ namespace MAI2System
 
 		public static string KaleidxScopeMovieFileName04
 		{
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			get
 			{
 				return _003CKaleidxScopeMovieFileName04_003Ek__BackingField;
@@ -258,7 +258,7 @@ namespace MAI2System
 
 		public static string KaleidxScopeMovieLastBossReMAS
 		{
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			get
 			{
 				return _003CKaleidxScopeMovieLastBossReMAS_003Ek__BackingField;
@@ -267,7 +267,7 @@ namespace MAI2System
 
 		public static string KaleidxScopeMovieLastBoss
 		{
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			get
 			{
 				return _003CKaleidxScopeMovieLastBoss_003Ek__BackingField;
@@ -276,7 +276,7 @@ namespace MAI2System
 
 		public static string KaleidxScopeSoundLastBossReMAS
 		{
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			get
 			{
 				return _003CKaleidxScopeSoundLastBossReMAS_003Ek__BackingField;
@@ -285,7 +285,7 @@ namespace MAI2System
 
 		public static string KaleidxScopeSoundLastBoss
 		{
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			get
 			{
 				return _003CKaleidxScopeSoundLastBoss_003Ek__BackingField;

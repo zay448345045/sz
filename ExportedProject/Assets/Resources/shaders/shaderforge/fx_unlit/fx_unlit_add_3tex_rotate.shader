@@ -16,7 +16,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Add_3Tex_Rotate" {
 			Blend One One, One One
 			ZWrite Off
 			Cull Off
-			GpuProgramID 56794
+			// GpuProgramID 56794
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

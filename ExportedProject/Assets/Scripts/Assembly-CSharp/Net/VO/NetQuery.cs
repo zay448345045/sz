@@ -1,27 +1,27 @@
-using System.Runtime.CompilerServices;
+// using System.Runtime.CompilerServices;
 
 namespace Net.VO
 {
 	public class NetQuery<T0, T1> : INetQuery where T0 : VOSerializer, new() where T1 : VOSerializer, new()
 	{
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		private readonly string _003CApi_003Ek__BackingField;
 
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		private readonly ulong _003CUserId_003Ek__BackingField;
 
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		private readonly string _003CBearer_003Ek__BackingField;
 
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		private readonly T0 _003CRequest_003Ek__BackingField;
 
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		private readonly T1 _003CResponse_003Ek__BackingField;
 
 		public string Api
 		{
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			get
 			{
 				return _003CApi_003Ek__BackingField;
@@ -30,7 +30,7 @@ namespace Net.VO
 
 		public ulong UserId
 		{
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			get
 			{
 				return _003CUserId_003Ek__BackingField;
@@ -39,7 +39,7 @@ namespace Net.VO
 
 		public string Bearer
 		{
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			get
 			{
 				return _003CBearer_003Ek__BackingField;
@@ -48,7 +48,7 @@ namespace Net.VO
 
 		public T0 Request
 		{
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			get
 			{
 				return _003CRequest_003Ek__BackingField;
@@ -57,7 +57,7 @@ namespace Net.VO
 
 		public T1 Response
 		{
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			get
 			{
 				return _003CResponse_003Ek__BackingField;

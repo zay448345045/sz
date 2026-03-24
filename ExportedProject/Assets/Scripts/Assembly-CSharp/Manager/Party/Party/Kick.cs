@@ -1,5 +1,5 @@
 using System;
-using System.Runtime.CompilerServices;
+// using System.Runtime.CompilerServices;
 using PartyLink;
 
 namespace Manager.Party.Party
@@ -9,12 +9,12 @@ namespace Manager.Party.Party
 	{
 		public RecruitInfo RecruitInfo;
 
-		[CompilerGenerated]
+		// [CompilerGenerated]
 		private readonly KickBy _003CKickBy_003Ek__BackingField;
 
 		public KickBy KickBy
 		{
-			[CompilerGenerated]
+			// [CompilerGenerated]
 			get
 			{
 				return _003CKickBy_003Ek__BackingField;

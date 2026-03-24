@@ -30,7 +30,7 @@ Shader "RD3FX/FX/hy/FX_Frame" {
 			ColorMask RGB
 			ZWrite Off
 			Cull Off
-			GpuProgramID 204
+			// GpuProgramID 204
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -197,7 +197,7 @@ Shader "RD3FX/FX/hy/FX_Frame" {
 			ColorMask RGB
 			ZWrite Off
 			Cull Off
-			GpuProgramID 90657
+			// GpuProgramID 90657
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

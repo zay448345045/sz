@@ -26,7 +26,7 @@ Shader "RD3FX/FX/FX_2D/FX_2D_Frame_Gold_Amp" {
 			Blend SrcAlpha OneMinusSrcAlpha, SrcAlpha OneMinusSrcAlpha
 			ColorMask RGB
 			ZWrite Off
-			GpuProgramID 9654
+			// GpuProgramID 9654
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -137,7 +137,7 @@ Shader "RD3FX/FX/FX_2D/FX_2D_Frame_Gold_Amp" {
 			Blend SrcAlpha One, SrcAlpha One
 			ColorMask RGB
 			ZWrite Off
-			GpuProgramID 118389
+			// GpuProgramID 118389
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -217,7 +217,7 @@ Shader "RD3FX/FX/FX_2D/FX_2D_Frame_Gold_Amp" {
 			Name "ShadowCaster"
 			Tags { "IGNOREPROJECTOR" = "true" "IsEmissive" = "true" "LIGHTMODE" = "SHADOWCASTER" "QUEUE" = "Transparent+0" "RenderType" = "Transparent" "SHADOWSUPPORT" = "true" }
 			ColorMask RGB
-			GpuProgramID 244834
+			// GpuProgramID 244834
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

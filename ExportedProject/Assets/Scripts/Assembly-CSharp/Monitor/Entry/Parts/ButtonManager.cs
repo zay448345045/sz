@@ -159,7 +159,7 @@ namespace Monitor.Entry.Parts
 			dictionary[ButtonType.Return] = new Container(InputManager.ButtonSetting.Button05, ButtonControllerBase.GetFlatButtonParam(ButtonControllerBase.FlatButtonType.Back));
 			dictionary[ButtonType.Entry] = new Container(InputManager.ButtonSetting.Button04, ButtonControllerBase.GetFlatButtonParam(ButtonControllerBase.FlatButtonType.Entry));
 			_containers = dictionary;
-			base._002Ector();
+			// base._002Ector();
 		}
 	}
 }

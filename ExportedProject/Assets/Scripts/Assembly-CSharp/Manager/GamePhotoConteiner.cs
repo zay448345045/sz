@@ -1,5 +1,5 @@
 using System;
-using System.Runtime.CompilerServices;
+// using System.Runtime.CompilerServices;
 using UnityEngine;
 
 namespace Manager
@@ -8,13 +8,13 @@ namespace Manager
 	{
 		public bool Enable
 		{
-			[IsReadOnly]
+			// [IsReadOnly]
 			get;
 			private set; }
 
 		public Color32[] Colors
 		{
-			[IsReadOnly]
+			// [IsReadOnly]
 			get;
 			private set; }
 

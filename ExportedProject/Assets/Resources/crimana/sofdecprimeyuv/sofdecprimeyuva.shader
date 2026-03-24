@@ -12,7 +12,7 @@ Shader "CriMana/SofdecPrimeYuva" {
 		Pass {
 			Tags { "PreviewType" = "Plane" "QUEUE" = "Transparent" }
 			Blend SrcAlpha OneMinusSrcAlpha, SrcAlpha OneMinusSrcAlpha
-			GpuProgramID 55229
+			// GpuProgramID 55229
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

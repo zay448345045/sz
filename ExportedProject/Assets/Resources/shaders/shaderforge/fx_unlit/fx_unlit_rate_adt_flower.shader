@@ -20,7 +20,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Rate_1Tex_test_flower1" {
 			Blend SrcAlpha OneMinusSrcAlpha, SrcAlpha OneMinusSrcAlpha
 			ZWrite Off
 			Cull Off
-			GpuProgramID 18818
+			// GpuProgramID 18818
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

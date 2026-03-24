@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 using System.IO;
-using CriMana;
+using CriWare.CriMana;
 using MAI2.Util;
 using UnityEngine;
 

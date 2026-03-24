@@ -13,7 +13,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Add_1Tex_Bloom" {
 			Blend One One, One One
 			ZWrite Off
 			Cull Off
-			GpuProgramID 51129
+			// GpuProgramID 51129
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

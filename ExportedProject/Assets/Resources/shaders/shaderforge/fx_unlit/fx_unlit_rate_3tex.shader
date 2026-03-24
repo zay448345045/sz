@@ -18,7 +18,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Rate_3Tex" {
 			Blend SrcAlpha OneMinusSrcAlpha, SrcAlpha OneMinusSrcAlpha
 			ZWrite Off
 			Cull Off
-			GpuProgramID 16580
+			// GpuProgramID 16580
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

@@ -21,7 +21,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Add_2Tex_SSM" {
 			Blend One One, One One
 			ZWrite Off
 			Cull Off
-			GpuProgramID 49436
+			// GpuProgramID 49436
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

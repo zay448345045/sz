@@ -14,9 +14,9 @@ Shader "Custom/Sprites/CircleOutline" {
 			ZWrite Off
 			Cull Off
 			Fog {
-				Mode 0
+				// Mode 0
 			}
-			GpuProgramID 8966
+			// GpuProgramID 8966
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

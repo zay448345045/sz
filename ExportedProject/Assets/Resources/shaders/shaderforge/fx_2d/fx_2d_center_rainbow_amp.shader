@@ -24,7 +24,7 @@ Shader "RD3FX/FX/FX_2D/FX_2D_Center_Rainbow_Amp" {
 			Blend SrcAlpha OneMinusSrcAlpha, SrcAlpha OneMinusSrcAlpha
 			ColorMask RGB
 			ZWrite Off
-			GpuProgramID 65003
+			// GpuProgramID 65003
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -218,7 +218,7 @@ Shader "RD3FX/FX/FX_2D/FX_2D_Center_Rainbow_Amp" {
 			Blend SrcAlpha One, SrcAlpha One
 			ColorMask RGB
 			ZWrite Off
-			GpuProgramID 103766
+			// GpuProgramID 103766
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -348,7 +348,7 @@ Shader "RD3FX/FX/FX_2D/FX_2D_Center_Rainbow_Amp" {
 			Name "ShadowCaster"
 			Tags { "IGNOREPROJECTOR" = "true" "IsEmissive" = "true" "LIGHTMODE" = "SHADOWCASTER" "QUEUE" = "Transparent+0" "RenderType" = "Transparent" "SHADOWSUPPORT" = "true" }
 			ColorMask RGB
-			GpuProgramID 200389
+			// GpuProgramID 200389
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

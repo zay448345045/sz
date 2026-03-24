@@ -1,3 +1,5 @@
+// Upgrade NOTE: replaced 'glstate_matrix_projection' with 'UNITY_MATRIX_P'
+
 Shader "WaveDeformShader_v1.1" {
 	Properties {
 		[PerRendererData] _MainTex ("Sprite Texture", 2D) = "white" {}
@@ -41,12 +43,12 @@ Shader "WaveDeformShader_v1.1" {
 			Stencil {
 				ReadMask 0
 				WriteMask 0
-				Comp [Disabled]
+				Comp Off
 				Pass Keep
 				Fail Keep
 				ZFail Keep
 			}
-			GpuProgramID 23524
+			// GpuProgramID 23524
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -107,8 +109,8 @@ Shader "WaveDeformShader_v1.1" {
                 o.color = v.color * _Color;
                 o.texcoord.xy = v.texcoord.xy;
                 o.texcoord1 = v.vertex;
-                tmp0.xy = _ScreenParams.yy * glstate_matrix_projection._m01_m11;
-                tmp0.xy = glstate_matrix_projection._m00_m10 * _ScreenParams.xx + tmp0.xy;
+                tmp0.xy = _ScreenParams.yy * UNITY_MATRIX_P._m01_m11;
+                tmp0.xy = UNITY_MATRIX_P._m00_m10 * _ScreenParams.xx + tmp0.xy;
                 tmp0.xy = tmp0.ww / abs(tmp0.xy);
                 tmp0.xy = float2(_UIMaskSoftnessX.x, _UIMaskSoftnessY.x) * float2(0.25, 0.25) + abs(tmp0.xy);
                 o.texcoord2.zw = float2(0.25, 0.25) / tmp0.xy;

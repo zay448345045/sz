@@ -21,12 +21,12 @@ Shader "Custom/CircleFadeShader" {
 			Stencil {
 				ReadMask 0
 				WriteMask 0
-				Comp [Disabled]
+				Comp Off
 				Pass Keep
 				Fail Keep
 				ZFail Keep
 			}
-			GpuProgramID 6731
+			// GpuProgramID 6731
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

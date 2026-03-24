@@ -12,7 +12,7 @@ Shader "ToonShader_obj" {
 			Name "FORWARD"
 			Tags { "LIGHTMODE" = "FORWARDBASE" }
 			Cull Front
-			GpuProgramID 17966
+			// GpuProgramID 17966
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -77,7 +77,7 @@ Shader "ToonShader_obj" {
 		Pass {
 			Name "FORWARD"
 			Tags { "IGNOREPROJECTOR" = "true" "IsEmissive" = "true" "LIGHTMODE" = "FORWARDBASE" "QUEUE" = "Geometry+0" "RenderType" = "Opaque" "SHADOWSUPPORT" = "true" }
-			GpuProgramID 78543
+			// GpuProgramID 78543
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -268,7 +268,7 @@ Shader "ToonShader_obj" {
 			Tags { "IGNOREPROJECTOR" = "true" "IsEmissive" = "true" "LIGHTMODE" = "FORWARDADD" "QUEUE" = "Geometry+0" "RenderType" = "Opaque" "SHADOWSUPPORT" = "true" }
 			Blend One One, One One
 			ZWrite Off
-			GpuProgramID 148886
+			// GpuProgramID 148886
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
@@ -402,7 +402,7 @@ Shader "ToonShader_obj" {
 		Pass {
 			Name "ShadowCaster"
 			Tags { "IGNOREPROJECTOR" = "true" "IsEmissive" = "true" "LIGHTMODE" = "SHADOWCASTER" "QUEUE" = "Geometry+0" "RenderType" = "Opaque" "SHADOWSUPPORT" = "true" }
-			GpuProgramID 200390
+			// GpuProgramID 200390
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

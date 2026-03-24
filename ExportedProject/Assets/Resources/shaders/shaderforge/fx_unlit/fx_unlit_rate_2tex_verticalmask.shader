@@ -19,7 +19,7 @@ Shader "RD3FX/FX/Unlit/FX_Unlit_Rate_2Tex_VerticalMask" {
 			Blend SrcAlpha OneMinusSrcAlpha, SrcAlpha OneMinusSrcAlpha
 			ZWrite Off
 			Cull Off
-			GpuProgramID 25789
+			// GpuProgramID 25789
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag

@@ -13,9 +13,9 @@ Shader "Custom/Sprites/SpriteShadowShader" {
 			ZWrite Off
 			Cull Off
 			Fog {
-				Mode 0
+				// Mode 0
 			}
-			GpuProgramID 8164
+			// GpuProgramID 8164
 			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
